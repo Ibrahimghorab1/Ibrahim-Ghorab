@@ -12,9 +12,9 @@
 | CVR | 1.1% (click to purchase assumed) | Brief |
 | Frequency, retargeting | 4.2 (window not stated) | Brief |
 
-Missing: spend, CPM, ROAS, AOV, gross margin, audience sizes, date range, attribution setting, CTR and CVR by campaign, ad-level history. Without these I cannot confirm break-even, wasted spend or which campaign drives the averages.
+Missing: spend, CPM, ROAS, AOV, margin, audience sizes, date range, attribution setting, campaign and ad-level splits. Without these I cannot confirm break-even or wasted spend.
 
-**Benchmarks:** I am not comparing these numbers to any industry average. I cannot confirm a current, sourced CTR, CVR or frequency benchmark for Egyptian footwear on Meta. The right comparison is the account's own trailing 30/60/90 days, plus the break-even math in section 4.
+**Benchmarks:** I am not comparing these numbers to any industry average. I cannot confirm a current, sourced CTR, CVR or frequency benchmark for Egyptian footwear on Meta. We compare against the account's own history and the break-even math in section 4.
 
 ## 2. Metric chain diagnosis
 
@@ -29,15 +29,14 @@ CPC = CPM ÷ (1,000 × CTR). A rising CPC means either CPM is up, CTR is down, o
 
 **Weakest link (provisional):** CTR on retargeting, caused by saturation and fatigue. Fix that first, then revisit CVR once tracking is verified.
 
-## 3. Audit checklist to run once access is granted
+## 3. Audit checklist once access is granted
 
-1. Pixel and Conversions API: both live, deduplication working, Event Match Quality per event (Events Manager).
-2. Purchase event fires on order confirmation only, not on checkout start. Compare Meta purchases to Shopify orders and to delivered orders.
-3. Retargeting exclusions: purchasers excluded (suggest last 30 to 180 days, set by repurchase cycle), no overlap with prospecting.
-4. Audience size per retargeting ad set and frequency by 7-day window.
-5. Ad-level CTR and CPM trend; count of active creatives per ad set and last refresh date.
-6. Placement breakdown for CPM and CTR outliers.
-7. Policy: footwear is not a special ad category. Low risk, but check any claims (for example "original", "leather") are true and any discount shown is real.
+1. Pixel plus Conversions API live and deduplicated; Event Match Quality per event.
+2. Meta purchases vs Shopify orders vs delivered orders.
+3. Purchasers excluded from retargeting; no overlap with prospecting.
+4. Retargeting audience size and 7-day frequency per ad set.
+5. Ad-level CTR and CPM trend, creative count and last refresh date.
+6. Policy: footwear is not a special ad category. Low risk, but every claim and discount shown must be true.
 
 ## 4. Break-even math (fill in with client data)
 
@@ -92,10 +91,7 @@ Do not stop any test early on a platform "winning" label before the planned samp
 Creative production for Tests 1 and 3 starts only after Ibrahim issues the ad creation brief.
 
 ## 8. Handoffs
-
-- analytics-tracking-specialist: CAPI, deduplication, COD delivered-order reconciliation.
-- creative-director: briefs for Tests 1 and 3 once approved.
-- seo-web-specialist: Test 4.
+analytics-tracking-specialist (CAPI, COD reconciliation), creative-director (Tests 1 and 3 briefs), seo-web-specialist (Test 4).
 
 ## Skills used
 `ads-meta` (audit framework and cold-start evidence rules), `ab-testing` (hypothesis format, sample size method, readout rules). Supermetrics and Adspirer were not used: no test account data exists and the Adspirer connector is not reachable in this session.

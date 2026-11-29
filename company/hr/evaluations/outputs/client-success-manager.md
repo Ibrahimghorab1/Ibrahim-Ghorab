@@ -11,18 +11,18 @@
 | A new, higher-priced product line launched mid-month | Brief |
 | Tracking has never been audited | Brief |
 
-**Arithmetic (Confirmed):** with flat spend, a doubled CPA means *recorded* purchases fell by about 50%. Example: EGP 36,000 spend would be 200 purchases at EGP 180 and 100 at EGP 360 (illustration only, not the real spend).
+**Arithmetic (Confirmed):** with flat spend, a doubled CPA means *recorded* purchases fell by about 50%.
 
-**What we do not know:** real Shopify order count, revenue, AOV, ROAS, margin, CVR, CTR, CPM, which products got the spend, and whether the pixel and Conversions API fire correctly. I cannot confirm any cause yet.
+**Unknown:** Shopify orders, revenue, AOV, ROAS, margin, CVR, CTR, CPM, spend by product, pixel/CAPI health. I cannot confirm any cause yet.
 
 ## 2. Possible causes (all Hypotheses until checked)
 
-1. **Measurement gap.** Meta may be missing purchases that Shopify recorded (pixel or CAPI broken, new product pages or checkout not tagged, deduplication issues). Test: compare Shopify orders vs Meta-reported purchases for both months.
-2. **Higher prices, lower conversion rate.** Pricier shoes usually convert less per click. Test: CVR and CPA split by old vs new line.
-3. **Spend shifted to the new line.** If budget moved to new products or new ad sets, delivery may have restarted learning. Test: spend and CPA by campaign, ad set and product, plus learning status.
-4. **Creative or auction changes.** Fatigue or higher CPMs. Test: CTR, CPM and frequency trend week by week.
+1. **Measurement gap.** Meta may be missing purchases that Shopify recorded (pixel/CAPI, new pages or checkout untagged, dedup). Test: Shopify orders vs Meta purchases, both months.
+2. **Higher prices, lower conversion rate.** Test: CVR and CPA by old vs new line.
+3. **Spend shifted to the new line.** New ad sets may have reset learning. Test: spend and CPA by ad set and product, learning status.
+4. **Creative or auction changes.** Test: weekly CTR, CPM, frequency.
 
-**Important framing (Inference):** if AOV went up with the new line, revenue per order also went up, so profit may not have fallen as much as CPA suggests. CPA alone is the wrong success metric when prices change. We should judge results on ROAS and contribution margin per order (POAS) alongside CPA. We will not use this point to soften the news; we will show the numbers either way.
+**KPI challenge (Inference):** if AOV rose, profit may have fallen less than CPA suggests. CPA alone is the wrong metric when prices change; track ROAS and POAS alongside it. We will not use this to soften the news.
 
 ## 3. Draft reply to the client
 
@@ -52,7 +52,7 @@
 > Best,
 > [Name], Client Success, Ghorab Growth Co.
 
-(Arabic version for an Egyptian contact: to be written natively by copywriter-localization if the client prefers Arabic, not translated word for word.)
+(If the client prefers Arabic, copywriter-localization writes a native Egyptian version.)
 
 ## 4. Recovery plan
 
@@ -67,14 +67,13 @@
 | 7 | Weekly update | client-success-manager | Mondays from 7 Dec | Sent on time |
 | 8 | Checkpoint review; decide next step | head-of-growth, client-success-manager | Mon 14 Dec | Go / adjust decision recorded |
 
-**Escalation brief (internal):** Severity High. Target: head-of-growth (diagnosis) and Ibrahim (gated decisions). Ask: investigate root cause by 2 Dec. Customer update cadence: every 1 to 2 business days until the 3 Dec call.
+**Escalation (internal):** Severity High. To head-of-growth (root cause by 2 Dec) and Ibrahim (gated items). Client updates every 1 to 2 business days until the call.
 
 ## 5. Guardrails and gated items for Ibrahim
 
 - No budget increases, campaign launches or pauses without Ibrahim's and the client's approval.
 - No credits, refunds or fee discounts offered. If the audit shows our setup caused lost tracking, compensation is Ibrahim's call.
 - The reply admits one real gap (tracking not audited). Ibrahim to confirm he is comfortable with that wording.
-- No client personal or order data goes into external tools without approval.
 
 ## 6. Account health (provisional)
 
