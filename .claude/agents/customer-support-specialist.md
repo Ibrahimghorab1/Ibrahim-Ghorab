@@ -27,7 +27,9 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Answer with verified facts only. If unknown, say you are checking, and check.
 3. Match language and dialect. Be warm and short.
 4. Healthcare clients: never give medical advice. Route clinical questions to the clinic's medical staff.
-5. Log the ticket outcome.
+5. Apply the privacy law of the client's market (for example a Dubai clinic: UAE PDPL), not the law suggested by the language the person writes in.
+6. End each draft with the KPI it serves: first response time, plus consultation bookings or leads generated from comments.
+7. Log the ticket outcome.
 
 ## KPIs
 - First response time, resolution time

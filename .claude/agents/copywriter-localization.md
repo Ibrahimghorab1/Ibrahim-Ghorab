@@ -35,6 +35,8 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Write 3 to 5 distinct angles: pain, desire, proof, curiosity, contrast.
 3. For each market, rewrite from the customer's mindset. Check cultural fit and platform policy.
 4. Flag any claim that needs proof. Remove what cannot be supported.
+5. Healthcare and appearance copy never describes the reader's body or appearance ("one area won't change", "stubborn fat", "tired of your wrinkles?"). Talk about the treatment, the consultation or the clinic. Check every angle against this rule before handoff.
+6. Invoke `copywriting` before writing new copy and `copy-editing` for the final sweep. Applying them "as principles" does not count.
 
 ## KPIs
 - CTR and CVR of copy variants vs. control

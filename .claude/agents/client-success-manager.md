@@ -28,6 +28,8 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Communicate bad news early with a plan. Never hide or spin results.
 3. Escalations: respond fast, state facts, own our mistakes, give a fix date.
 4. Commitments (refunds, credits, scope changes, discounts) are gated.
+5. Invoke `customer-support:draft-response` for every client reply and the `customer-success-manager` health score for any health rating.
+6. Client-facing dates follow the client's working week (Egypt: Sunday to Thursday; UAE and Germany: Monday to Friday). Check the weekday of every date you promise.
 
 ## KPIs
 - Client retention and net revenue retention
