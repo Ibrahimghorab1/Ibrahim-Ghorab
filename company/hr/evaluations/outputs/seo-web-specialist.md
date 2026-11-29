@@ -6,7 +6,6 @@
 ## 1. Goal and KPIs
 - Primary KPI: consultation bookings from organic (form + WhatsApp + calls), tracked as GA4 key events.
 - Secondary: GBP calls and direction requests, top-10 visibility for the priority clusters below.
-- Not a success metric: raw sessions or rankings on informational terms that never book.
 
 ## 2. Bilingual keyword clusters (one cluster = one page)
 Arabic is written for Gulf searchers, not translated. Each language gets its own page with its own research; terms below are seed hypotheses to validate in Ahrefs.
@@ -25,7 +24,6 @@ Arabic is written for Gulf searchers, not translated. Each language gets its own
 Notes:
 - "Fat-burn injections" is the client's wording. Searchers and regulators use "fat dissolving" or "lipolysis"; verify which term the clinic's licensed product supports before naming the page.
 - Price terms ("cost", "سعر") are high intent. Publish price ranges only if the clinic approves them; do not invent prices.
-- Orphans to research: "hair transplant for women", "beard transplant", "medical tourism UAE hair".
 
 ## 3. Site architecture and hreflang plan
 - Subfolders on one domain: `/en/` and `/ar/`. Arabic pages fully RTL (`dir="rtl"`, Arabic URL slugs or transliterated slugs, consistent choice), localized meta titles, Arabic CTAs, WhatsApp-first.
@@ -42,9 +40,7 @@ Source: DHA "Standards for Medical Advertisement Content in Social Media" (dha.g
 - No outcome guarantees: no "permanent", "100%", "best", "no side effects", "painless" (reported banned wording).
 - Before/after images only with written patient consent stating purpose and period, same person and lens, unedited, plus a "results vary between individuals" disclaimer. (Highly supported, press summaries; confirm in the current DHA text.)
 - Medical director approval for content naming the facility.
-- Every service page: who it is not suitable for, risks and recovery, named reviewing doctor with credentials, "book a consultation with a licensed doctor" CTA.
-- No patient data in external tools (UAE PDPL). Reviews and testimonials must be real and consented.
-- E-E-A-T (Inference): this is YMYL content, so doctor bylines, last-reviewed dates and clear authorship are ranking and trust requirements, not extras.
+- Every service page (YMYL): who it is not suitable for, risks and recovery, named reviewing doctor, last-reviewed date, "book a consultation with a licensed doctor" CTA. Only real, consented reviews; no patient data in external tools (UAE PDPL).
 
 ## 5. Local SEO (Google Business Profile)
 Per Google's "Guidelines for representing your business on Google" (seen via search results 2026-11-29; direct fetch blocked):
@@ -56,9 +52,7 @@ Per Google's "Guidelines for representing your business on Google" (seen via sea
 - NAP consistency across website, Apple Maps, Bing Places and UAE directories.
 
 ## 6. AI search visibility (AEO/GEO)
-- Answer-first FAQ sections in both languages, short factual answers reviewed by a doctor.
-- Consistent clinic facts (name, licence, doctors, location) across site, GBP and directories so AI answers cite one version.
-- Later: test prompts such as "best place for FUE in Dubai" in ChatGPT, Perplexity and AI Overviews and log citations (Ahrefs Brand Radar, if on plan).
+- Doctor-reviewed, answer-first FAQs in both languages and identical clinic facts across site, GBP and directories so AI answers cite one version. Track citations later (Ahrefs Brand Radar, if on plan).
 
 ## 7. Prioritized roadmap (impact on bookings x effort)
 | Priority | Weeks | Action | Owner | KPI |

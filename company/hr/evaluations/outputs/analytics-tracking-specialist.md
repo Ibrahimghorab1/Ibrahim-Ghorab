@@ -59,7 +59,7 @@ Order of work, highest risk first:
 
 1. **Fix duplicates and dedup** (if checks 6 to 10 show them). Keep one Pixel and one CAPI source, both sending `event_id` = order ID. Remove legacy scripts and extra apps. Hand to martech-automation-engineer. **Ibrahim approval required before any live tracking change.**
 2. **Handle COD.** Consider a server-side event on confirmed or delivered orders, and use Shopify net orders for ROAS. Optimizing on failed COD "purchases" trains Meta on bad signals.
-3. **Agree one reporting standard.** Meta numbers stay "platform-reported" (labelled with window and view/click split). Business decisions use Shopify net revenue. Report both side by side, never added together.
+3. **One reporting standard.** Meta stays "platform-reported" (labelled with window and click/view split); decisions use Shopify net revenue. Show both side by side, never summed.
 4. **Set a tolerance** with head-of-growth (working assumption, not a benchmark: 7-day-click purchases within 15 to 25% of matched Shopify orders) and track monthly.
 5. **Use incrementality** (geo or holdout test) for budget decisions, not any single attribution model.
 
@@ -71,10 +71,10 @@ KPI math to use once data is clean:
 
 ## 5. Sources (checked 2026-11-29)
 
-- Meta for Developers, "Handling Duplicate Pixel and Conversions API Events": https://developers.facebook.com/documentation/ads-commerce/conversions-api/deduplicate-pixel-and-server-events (seen via search result summary; page could not be opened from this session, so wording should be re-checked)
-- Shopify Help Center, Meta data sharing: https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing (search summary only; page may be outdated)
-- Meta attribution setting defaults: no official Meta page reachable. Third-party guide (Jon Loomer, "How Meta Ads Attribution Works in 2026"): https://www.jonloomer.com/meta-ads-attribution-2026/ notes the default may now include 1-day engaged-view. I cannot confirm the current default; verify in Ads Manager.
+- Meta for Developers, "Handling Duplicate Pixel and Conversions API Events": https://developers.facebook.com/documentation/ads-commerce/conversions-api/deduplicate-pixel-and-server-events (via search summary; page not reachable from this session, re-check wording)
+- Shopify Help Center, Meta data sharing: https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing (search summary; may be outdated)
+- Attribution defaults: no official Meta page reachable. Jon Loomer (third party): https://www.jonloomer.com/meta-ads-attribution-2026/ says the default may now include 1-day engaged-view. I cannot confirm this; verify in Ads Manager.
 
 ## Skills used
 
-`ads-attribution` (comparability gate: no single source as ground truth, no adding incompatible counts). Applied the SOP from my agent file. Supermetrics was not used because no account data exists for a fictional client.
+`ads-attribution` (comparability gate: no source as ground truth, no summing incompatible counts). Supermetrics not used: no account data exists for a fictional client.
