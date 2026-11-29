@@ -25,7 +25,7 @@ Inputs: spend EGP 3,000/day, AOV EGP 1,400, Meta-reported ROAS 1.8, gross margin
 
 **If doubled at the same 1.8 ROAS:** 6,000 × 1.8 = 10,800 revenue; × 0.40 = 4,320 gross profit; 4,320 − 6,000 = **−EGP 1,680/day, about −EGP 50,400/month**. This is the optimistic case. More spend usually reaches colder audiences at a higher CPA, so ROAS is more likely to fall than hold (Inference).
 
-**Margin sensitivity (break-even ROAS = 1 ÷ margin):** 35% → 2.86 · 40% → 2.50 · 45% → 2.22 · 50% → 2.00. Even at 50%, 1.8 is below break-even.
+**Margin sensitivity (break-even ROAS = 1 ÷ margin):** 35% → 2.86 · 40% → 2.50 · 45% → 2.22 · 50% → 2.00. Even at 50%, 1.8 loses money.
 
 **Important caveat:** "gross margin" may exclude shipping, payment fees, COD refusals and returns, which are significant costs for Egyptian e-commerce (Highly supported as a pattern; this client's actual rates: I cannot confirm this). If true contribution margin is below 40%, break-even ROAS is above 2.5.
 
@@ -52,7 +52,6 @@ Find the real bottleneck before touching spend. Funnel check, stage by stage: CT
 - Weak CTR: creative problem. Weak add to cart: product page or offer (price, sizing, trust, delivery info). Weak checkout completion: checkout friction or COD flow. High refusals: order confirmation (e.g. WhatsApp confirm step via lifecycle-crm-specialist).
 - Pause ad sets with verified CPA above break-even CPA.
 - Test AOV levers (bundles, second-pair offers) since a higher AOV raises the break-even CPA (AOV × margin).
-- Prioritize tests by impact × confidence ÷ effort.
 - **Exit criterion:** verified ROAS at or above 2.5 (or POAS at or above 1.0) for 7 consecutive days. Working target: 3.0 verified ROAS, which at today's spend gives 9,000 × 0.40 − 3,000 = **+EGP 600/day**.
 
 **Stage 2: Scale (only after Stage 1 passes, each step approved by Ibrahim).**
@@ -73,21 +72,12 @@ Per company rules, **any budget change requires Ibrahim's approval before execut
 5. Stock levels and fulfilment capacity at 2x order volume.
 6. Seasonality and any planned promotions.
 
-## 7. Specialist briefs (to issue after Ibrahim approves the plan)
+## 7. Specialist briefs (issued after Ibrahim approves)
 
-| Owner | Task | Done when |
-|---|---|---|
-| analytics-tracking-specialist | Pixel/CAPI audit + Meta vs. Shopify reconciliation | Verified ROAS figure and a fix list |
-| paid-media-specialist | Account audit and funnel metrics by ad set | Ad sets ranked by verified CPA vs. EGP 560 |
-| seo-web-specialist | Product page and checkout CRO review | Top 3 friction points with test hypotheses |
-| lifecycle-crm-specialist | COD confirmation and repeat-purchase flows | Proposed flow (not sent) |
-
-## Certainty summary
-
-- Confirmed: arithmetic from the inputs given.
-- Unverified: 40% margin, 1.8 ROAS.
-- Inference: ROAS likely declines with doubled spend.
-- Highly supported: COD costs matter in Egypt; gradual scaling steps.
+- **analytics-tracking-specialist:** Pixel/CAPI audit and Meta vs. Shopify reconciliation. Done: verified ROAS and fix list.
+- **paid-media-specialist:** funnel metrics by ad set. Done: ad sets ranked by verified CPA vs. EGP 560.
+- **seo-web-specialist:** product page and checkout CRO review. Done: top 3 friction points with test hypotheses.
+- **lifecycle-crm-specialist:** COD confirmation and repeat-purchase flows. Done: proposed flow, not sent.
 
 ## Skills used
 

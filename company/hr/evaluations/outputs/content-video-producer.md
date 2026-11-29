@@ -38,7 +38,7 @@ Caption: "{model_name} نزل رسمي 👟 مقاسك موجود؟ اكتب م�
 Hashtags (3 to 5, check live relevance before posting): #سنيكرز #مصر #ستايل #sneakers #{brand_handle}
 
 ## Shot list (iPhone Pro, 5 shots)
-Kit: iPhone Pro, 4K, Lark M2s mic on creator, CapCut Pro for edit and captions. Lock exposure and focus (long press AE/AF). Shoot vertical, clean lens, natural daylight or a window as key light. Record 3 takes of each.
+Kit: iPhone Pro 4K, Lark M2s mic, CapCut Pro. Lock AE/AF, shoot vertical, clean lens, window or daylight as key light, 3 takes each.
 
 | # | Shot | Framing and move | Settings | Location / props | Used at |
 |---|---|---|---|---|---|
@@ -50,12 +50,8 @@ Kit: iPhone Pro, 4K, Lark M2s mic on creator, CapCut Pro for edit and captions. 
 
 Shot 5 also covers the 1.5 to 6s talking lines, so record the full VO as one take for clean audio, then cut.
 
-**B-roll if time allows:** pile of old sneakers (problem beat), a quick outfit change spin.
-
 ## Version notes
-- V1 (this draft): Egyptian Arabic, creator-led.
-- V2 suggestion: same cut with Franco-Arab captions for younger Gen Z, A/B test hook rate.
-- V3 suggestion: 9s cut (hook + demo + CTA) for Spark Ads, only if Ibrahim approves paid.
+- V1: Egyptian Arabic, creator-led. V2: Franco-Arab captions, A/B test hook rate. V3: 9s cut for Spark Ads, only if Ibrahim approves paid.
 
 ## Compliance and guardrails
 - No reviews, ratings, sales counts, stock claims or discounts. Add proof only from verified client data (for example real customer UGC with signed usage rights).
