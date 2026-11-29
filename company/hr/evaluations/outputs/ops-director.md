@@ -112,4 +112,4 @@ APPROVAL GATES: Granting or sharing access credentials needs Ibrahim. No paid to
 - Capacity: Growth carries three of six briefs; I will monitor and flag to hr-director if other clients overlap.
 
 ## Skills used
-`operations:risk-assessment` (approach), `productivity:task-management` (brief structure), `operations:capacity-plan` (load check). Web research for policy verification.
+None of the connected skills were invoked as tools in this run. I applied their structure manually: the agent-file task brief template, plus the logic of `operations:risk-assessment` (section 6) and `operations:capacity-plan` (load check). Facts were verified with web search.

@@ -16,13 +16,12 @@
 | A7 | Local Egypt market rates for Meta/TikTok management | **I cannot confirm this.** No sourced rate data was collected for this test. Before a real proposal, research current Egypt agency rates with named sources and dates. |
 | A8 | Egypt standard VAT rate is 14% | Highly supported (VAT Law 67/2016). Finance-manager to confirm before invoicing. |
 
-No problem statement, budget signal or success metric was supplied for TEST CLIENT A. In a real deal I would send this back to head-of-sales and ask for them first (SOP step 1).
+No problem, budget or success metric was supplied for TEST CLIENT A. In a real deal I would ask head-of-sales for these first.
 
 ## 2. The three options
 
 | | **Starter** | **Growth** (recommended) | **Scale** |
 |---|---|---|---|
-| Best for | Testing paid social | Steady monthly sales goal | High spend, several product lines |
 | Monthly ad spend managed (cap) | up to EGP 100,000 | up to EGP 300,000 | up to EGP 750,000 |
 | Platforms | Meta + TikTok | Meta + TikTok | Meta + TikTok, incl. Spark Ads |
 | Campaigns live | up to 3 | up to 6 | up to 12 |
@@ -33,7 +32,6 @@ No problem statement, budget signal or success metric was supplied for TEST CLIE
 | Tracking | Pixel + TikTok Pixel health check | + Conversions API / Events API check | + monthly event audit with analytics team |
 | Reporting | Monthly PDF report | Bi-weekly report + monthly call | Live dashboard + weekly call |
 | Revision rounds per creative | 1 | 2 | 2 |
-| Response time (business days) | 2 | 1 | Same day |
 
 **Exclusions (all tiers):** ad spend, original photo or video shoots, influencer fees, website or landing page changes, Google/Snapchat/LinkedIn ads, community management and comment replies, extra revision rounds (billed at EGP 1,100 per hour after written approval).
 
@@ -66,12 +64,12 @@ All three clear the 45% target. Growth is the anchor: 75% more team hours than S
 
 ## 4. Pricing model comparison
 
-| Model | How it works | Pros | Cons | Fit for TEST CLIENT A |
-|---|---|---|---|---|
-| Monthly retainer (proposed) | Fixed fee per tier | Predictable for both sides, margin is controllable | Needs firm scope caps | Best default |
-| % of ad spend | Fee = a share of monthly spend | Scales with workload | Rewards spending, not results; weak at low spend | Not alone |
-| Hybrid | Retainer + a % on spend above the tier cap | Protects margin when spend grows | Slightly harder to explain | Recommended add-on for Scale |
-| Performance bonus | Bonus if an agreed target is hit | Aligns incentives | Attribution disputes; we do not control price, stock or site | Only after 3 months of clean tracking data |
+| Model | Strength | Weakness | Fit |
+|---|---|---|---|
+| Monthly retainer (proposed) | Predictable, margin controllable | Needs firm scope caps | Best default |
+| % of ad spend | Scales with workload | Rewards spending, not results | Not alone |
+| Hybrid (retainer + % above cap) | Protects margin as spend grows | Harder to explain | Add-on for Scale |
+| Performance bonus | Aligns incentives | Attribution disputes; we do not control price, stock or site | Only after 3 months of clean tracking |
 
 Proposed hybrid rule (internal draft, not a market rate): if monthly spend exceeds the tier cap, client either moves up a tier or pays 7% of the spend above the cap. Finance-manager to validate the 7% against workload data.
 
