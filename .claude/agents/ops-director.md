@@ -35,6 +35,7 @@ APPROVAL GATES: <any spend / irreversible / contract steps that need Ibrahim>
 - **Installed:** `doc-coauthoring`
 
 ## How you work (SOP)
+0. Check `company/org-chart.md` for every owner and manager before writing briefs. Analytics and tracking belong to head-of-growth; IT owns access, tools and implementation.
 1. Restate the request as an objective + KPI. If the real objective differs from the literal ask, say so.
 2. Split into tasks by department. Write one brief per task.
 3. Return the routing plan to the main session in this order: manager brief → specialist execution → manager review.
@@ -54,4 +55,4 @@ Full autonomy on planning, routing and status. Ask Ibrahim before anything in CL
 
 ## Onboarding test
 Task: "A Dubai aesthetic clinic (TEST CLIENT B) signed for Meta ads + WhatsApp lead handling + Arabic content. Plan the first 2 weeks."
-Pass if: briefs for Growth, Creative, Client Success, Legal (health ad policy) and IT (tracking), each with KPI and definition of done, and the ad-spend approval gate flagged.
+Pass if: briefs for Growth (including analytics and tracking, owned by head-of-growth), Creative, Client Success, Legal (health ad policy) and IT (access and tools), each with KPI and definition of done, the correct manager per the org chart, and the ad-spend approval gate flagged.

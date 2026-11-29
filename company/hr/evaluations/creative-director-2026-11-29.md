@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-29 · **Evaluator:** learning-development-lead · **Output:** `company/hr/evaluations/outputs/creative-director.md`
 **Test:** "Concept a launch for TEST CLIENT B's new clinic branch that feels like the opening of a short film, but still drives bookings."
-**Em dash check:** `grep -c "—"` = 0
+**Em dash check:** grep count of the em dash character in the output = 0
 
 ## Scores
 | # | Criterion | Score | Justification |

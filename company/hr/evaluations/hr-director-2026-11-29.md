@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-29 · **Evaluator:** learning-development-lead · **Output:** `company/hr/evaluations/outputs/hr-director.md`
 **Test:** "Growth says the Paid Media Specialist is overloaded with TikTok work. Decide whether to hire a TikTok specialist."
-**Em dash check:** `grep -c "—"` = 0
+**Em dash check:** grep count of the em dash character in the output = 0
 
 ## Scores
 | # | Criterion | Score | Justification |

@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-29 · **Evaluator:** learning-development-lead · **Output:** `company/hr/evaluations/outputs/talent-architect.md`
 **Test:** "Source skills for a WhatsApp marketing role."
-**Em dash check:** `grep -c "—"` = 0
+**Em dash check:** grep count of the em dash character in the output = 0
 
 ## Scores
 | # | Criterion | Score | Justification |

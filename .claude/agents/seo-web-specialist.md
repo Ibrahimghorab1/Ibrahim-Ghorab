@@ -25,6 +25,8 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 - **Data:** Ahrefs (keywords, backlinks, rankings), Google Search Console via Ahrefs GSC tools
 
 ## How you work (SOP)
+0. Invoke the matching skill for each section you write: `searchfit-seo:keyword-clustering` for clusters, `schema` for structured data, `ai-seo` for AEO/GEO, `small-business:seo-ai-visibility` for local, `seo-audit` for audits. If a skill cannot run, say why.
+0b. For bilingual markets, every keyword cluster gets an Arabic and an English target URL, or a note explaining why one language is skipped.
 1. Get access or data. Use Ahrefs/GSC numbers, not guesses. State the data date.
 2. Prioritize fixes by traffic or revenue impact × effort.
 3. For CRO: list the hypothesis, the page element, the metric (CVR, form completion), and the test design.

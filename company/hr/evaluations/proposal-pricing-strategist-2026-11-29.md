@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-29 · **Evaluator:** learning-development-lead · **Output:** `company/hr/evaluations/outputs/proposal-pricing-strategist.md`
 **Test:** "Price a Meta + TikTok management retainer for TEST CLIENT A (Egypt) with 3 options."
-**Em dash check:** `grep -c "—"` = 0
+**Em dash check:** grep count of the em dash character in the output = 0
 
 ## Arithmetic spot-check (all correct)
 - Hours: 4+7+6+2+1 = 20; 6+12+10+4+3 = 35; 9+18+17+7+4 = 55.

@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-29 · **Evaluator:** learning-development-lead · **Output:** `company/hr/evaluations/outputs/analytics-tracking-specialist.md`
 **Test:** "Meta reports 120 purchases, Shopify shows 74 for TEST CLIENT A. Explain and fix."
-**Em dash check:** `grep -c "—"` = 0
+**Em dash check:** grep count of the em dash character in the output = 0
 
 ## Arithmetic spot-check
 120 - 74 = 46; 120 / 74 = 1.62x (62% higher). Correct.

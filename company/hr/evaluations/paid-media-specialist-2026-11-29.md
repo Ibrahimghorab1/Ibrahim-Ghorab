@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-29 · **Evaluator:** learning-development-lead · **Output:** `company/hr/evaluations/outputs/paid-media-specialist.md`
 **Test:** "Audit this Meta account summary for TEST CLIENT A: CTR 0.6%, CPC rising, CVR 1.1%, frequency 4.2 on retargeting."
-**Em dash check:** `grep -c "—"` = 0
+**Em dash check:** grep count of the em dash character in the output = 0
 
 ## Arithmetic spot-check (all correct)
 Two-proportion sample size, alpha 0.05 two-sided, power 0.80:
