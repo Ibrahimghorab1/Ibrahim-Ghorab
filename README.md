@@ -27,6 +27,7 @@ Examples:
 | `company/org-chart.md` | Roles, reporting lines, KPIs |
 | `company/skills-registry.md` | Skills per role, approved, rejected, gaps |
 | `company/hr/` | Hiring SOP, role template, skill vetting, training and evaluation |
+| `company/office/ghorab-hq.html` | Virtual HQ floor plan (published as a private artifact) |
 
 ## Guardrails
 Agents act autonomously on tasks their manager assigns, except: spending money, irreversible actions, contracts, and access or credentials. Those always need Ibrahim's approval. Ibrahim assigns ad creation tasks personally.

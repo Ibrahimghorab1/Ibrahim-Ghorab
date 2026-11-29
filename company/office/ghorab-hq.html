@@ -1,0 +1,240 @@
+<title>Ghorab Growth HQ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an architectural floor plan of one office level. Rooms = departments, desks = agents, side drawer = agent profile. */
+:root{
+  --paper:#EEF0EC; --room:#FFFFFF; --ink:#14202A; --muted:#5B6870; --line:#C5CCC6; --wall:#1E2C37;
+  --brass:#9C7536; --brass-soft:#F3EBDD; --ok:#2F7A55; --ok-soft:#E3F1E9; --warn:#9A6A12; --warn-soft:#F7EDD6;
+  --shadow:0 1px 2px rgba(20,32,42,.06),0 8px 24px rgba(20,32,42,.06);
+  --f-display:"Sora","Segoe UI",system-ui,sans-serif; --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0D1217; --room:#141B22; --ink:#E6EAE6; --muted:#97A3A9; --line:#2B353E; --wall:#C9D1CC;
+  --brass:#CFA766; --brass-soft:#2A2418; --ok:#6CC69A; --ok-soft:#15281F; --warn:#E2B460; --warn-soft:#2B2312;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0D1217; --room:#141B22; --ink:#E6EAE6; --muted:#97A3A9; --line:#2B353E; --wall:#C9D1CC;
+  --brass:#CFA766; --brass-soft:#2A2418; --ok:#6CC69A; --ok-soft:#15281F; --warn:#E2B460; --warn-soft:#2B2312;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.55 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:32px 32px;background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;background:var(--paper);opacity:.82;pointer-events:none;z-index:-1}
+.wrap{max-width:1240px;margin:0 auto;display:grid;gap:22px}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+.brand{display:flex;gap:14px;align-items:center}
+.mark{width:46px;height:46px;border:2px solid var(--wall);display:grid;place-items:center;font:700 17px var(--f-display);color:var(--wall);position:relative}
+.mark::after{content:"";position:absolute;right:-2px;bottom:-2px;width:14px;height:14px;background:var(--brass)}
+h1{font:600 clamp(24px,3.2vw,34px)/1.1 var(--f-display);margin:0;letter-spacing:-.01em;text-wrap:balance}
+.sub{margin:4px 0 0;color:var(--muted)}
+.stats{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--wall);background:var(--room)}
+.stat{padding:10px 18px;border-right:1px solid var(--line);min-width:0}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:600 22px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 12.5px var(--f-body);border:1px solid var(--line);background:var(--room);color:var(--ink);padding:6px 11px;cursor:pointer;border-radius:999px}
+.chip[aria-pressed="true"]{background:var(--wall);color:var(--paper);border-color:var(--wall)}
+.chip:focus-visible,.desk:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.search{position:relative}
+.search input{font:14px var(--f-body);padding:8px 12px 8px 34px;border:1px solid var(--line);background:var(--room);color:var(--ink);width:min(260px,100%)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+.plan-frame{border:2px solid var(--wall);background:var(--room);padding:14px;box-shadow:var(--shadow);position:relative}
+.plan-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px;flex-wrap:wrap}
+.north{display:flex;align-items:center;gap:6px}
+.north svg{width:22px;height:22px}
+.plan{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0;border:1px solid var(--wall)}
+.room{border:1px solid var(--wall);margin:-.5px;padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0;position:relative;transition:opacity .2s,background .2s}
+.room.dim{opacity:.28}
+.room.hl{background:var(--brass-soft)}
+.room .door{position:absolute;width:26px;height:3px;background:var(--room);bottom:-2px;left:22px}
+.room-hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.room h2{font:600 15px/1.2 var(--f-display);margin:0}
+.room-hd .mono{white-space:nowrap}
+.desks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.desk{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:9px 10px;border:1px solid var(--line);background:var(--room);min-width:0}
+.desk:hover{border-color:var(--brass)}
+.desk[aria-current="true"]{border-color:var(--brass);box-shadow:inset 3px 0 0 var(--brass)}
+.avatar{flex:none;width:32px;height:32px;display:grid;place-items:center;font:600 12px var(--f-mono);border:1px solid var(--wall);color:var(--wall)}
+.mgr .avatar{background:var(--wall);color:var(--room)}
+.desk-txt{min-width:0;display:grid}
+.desk-txt span:first-child{font-weight:600;font-size:13px;line-height:1.25;overflow-wrap:anywhere}
+.score{font:500 11px var(--f-mono);font-variant-numeric:tabular-nums;justify-self:start;padding:1px 6px;margin-top:3px;border-radius:3px}
+.s-top{background:var(--ok-soft);color:var(--ok)} .s-mid{background:var(--ok-soft);color:var(--ok)} .s-edge{background:var(--warn-soft);color:var(--warn)}
+.ceo .desk{cursor:default}
+.r-ceo{grid-column:span 3} .r-ops{grid-column:span 3} .r-growth{grid-column:span 6}
+.r-sales{grid-column:span 4} .r-creative{grid-column:span 4} .r-cs{grid-column:span 4}
+.r-hr{grid-column:span 4} .r-it{grid-column:span 4} .r-fin{grid-column:span 4}
+.corridor{grid-column:1/-1;padding:7px 14px;border:1px dashed var(--line);margin:-.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+aside.panel{position:sticky;top:max(16px,env(safe-area-inset-top,0px));border:2px solid var(--wall);background:var(--room);box-shadow:var(--shadow);display:grid}
+.panel-hd{padding:18px 18px 14px;border-bottom:1px solid var(--line);display:grid;gap:6px}
+.panel-hd h3{font:600 20px/1.2 var(--f-display);margin:0;text-wrap:balance}
+.panel-bd{padding:16px 18px 18px;display:grid;gap:16px}
+.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px 10px;font-size:13.5px}
+.kv dt{color:var(--muted)} .kv dd{margin:0;overflow-wrap:anywhere}
+.sec h4{margin:0 0 6px;font:500 11.5px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sec p{margin:0;max-width:65ch}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font:12px var(--f-mono);padding:3px 7px;border:1px solid var(--line);background:var(--paper);overflow-wrap:anywhere}
+.meter{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin-top:6px}
+.meter i{height:8px;background:var(--line)} .meter i.on{background:var(--ok)} .meter.edge i.on{background:var(--warn)}
+.call{display:flex;gap:8px;align-items:stretch}
+.call code{flex:1;min-width:0;font:12.5px/1.45 var(--f-mono);background:var(--paper);border:1px solid var(--line);padding:8px 10px;overflow-wrap:anywhere}
+.btn{font:600 12.5px var(--f-body);border:1px solid var(--wall);background:var(--wall);color:var(--room);padding:0 12px;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.legend span{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;color:var(--muted)}
+.legend i{width:12px;height:12px;display:inline-block;border:1px solid var(--wall)}
+.legend i.m{background:var(--wall)}
+.rules{border:1px solid var(--line);background:var(--room);padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.rules div{min-width:0} .rules b{display:block;font:600 14px var(--f-display);margin-bottom:2px}
+.rules p{margin:0;color:var(--muted);font-size:13.5px}
+@media (max-width:1020px){.layout{grid-template-columns:1fr} aside.panel{position:static}}
+@media (max-width:760px){.plan{grid-template-columns:1fr}.plan>.room,.corridor{grid-column:1/-1}.stat{padding:8px 12px}.stat b{font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">GG</div>
+      <div>
+        <div class="mono">Headquarters · Level 1 · Remote-first AI office</div>
+        <h1>Ghorab Growth Co.</h1>
+        <p class="sub">Digital marketing and growth for Egypt, the GCC, DACH and global brands.</p>
+      </div>
+    </div>
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>21</b><span class="mono">Agents</span></div>
+      <div class="stat" role="listitem"><b>8</b><span class="mono">Departments</span></div>
+      <div class="stat" role="listitem"><b>43</b><span class="mono">Vetted skills</span></div>
+      <div class="stat" role="listitem"><b>21/21</b><span class="mono">Tests passed</span></div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="chips" id="filters" aria-label="Filter by department"></div>
+    <label class="search" for="q"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Find a teammate or skill" aria-label="Find a teammate or skill"></label>
+  </div>
+
+  <div class="layout">
+    <section class="plan-frame" aria-label="Office floor plan">
+      <div class="plan-head">
+        <div class="legend"><span><i class="m"></i>Manager desk</span><span><i></i>Specialist desk</span><span class="mono">Score = onboarding test, 29 Nov 2026</span></div>
+        <div class="north mono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 17 20 12 16 7 20Z" fill="currentColor" style="color:var(--brass)"/></svg>N</div>
+      </div>
+      <div class="plan" id="plan"></div>
+    </section>
+
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <section class="rules" aria-label="House rules">
+    <div><b>Chain of command</b><p>You brief Ops. Managers plan and review. Specialists execute.</p></div>
+    <div><b>Your sign-off</b><p>Spend, irreversible actions, contracts and access always come to you first.</p></div>
+    <div><b>No fabrication</b><p>No invented results, benchmarks or sources. Unverifiable means "I cannot confirm this".</p></div>
+    <div><b>Ad creation</b><p>Starts only on a brief from Ibrahim.</p></div>
+  </section>
+</div>
+
+<script>
+const DEPTS=[
+ {id:"ceo",name:"Founder's Office",code:"L1-01",cls:"r-ceo"},
+ {id:"ops",name:"Operations Control",code:"L1-02",cls:"r-ops"},
+ {id:"growth",name:"Growth Floor",code:"L1-03",cls:"r-growth"},
+ {id:"sales",name:"Sales Room",code:"L1-04",cls:"r-sales"},
+ {id:"creative",name:"Creative Studio",code:"L1-05",cls:"r-creative"},
+ {id:"cs",name:"Client Success",code:"L1-06",cls:"r-cs"},
+ {id:"hr",name:"People & Talent",code:"L1-07",cls:"r-hr"},
+ {id:"it",name:"IT & MarTech",code:"L1-08",cls:"r-it"},
+ {id:"fin",name:"Finance & Legal",code:"L1-09",cls:"r-fin"}
+];
+const A=[
+ {id:"ibrahim",name:"Ibrahim Ghorab",title:"Founder & CEO",dept:"ceo",mgr:true,human:true,reports:"",mission:"Sets direction, approves spend and commitments, assigns ad creation.",skills:[],kpi:["Agency revenue","Profit"]},
+ {id:"ops-director",name:"Operations Director",title:"COO",dept:"ops",mgr:true,reports:"Ibrahim",score:10,mission:"Turns every request into owned, on-time tasks with a KPI.",skills:["operations:capacity-plan","operations:status-report","operations:risk-assessment","productivity:task-management"],kpi:["On-time delivery","Rework rate","Kickoff within 5 days"],fix:"Checks the org chart before assigning owners."},
+ {id:"head-of-growth",name:"Head of Growth",title:"Marketing delivery lead",dept:"growth",mgr:true,reports:"Ibrahim",score:12,mission:"Profitable growth: traffic, conversion, revenue, retention, scale.",skills:["marketing:campaign-plan","marketing:performance-report","attribution","cro","launch"],kpi:["Client KPI attainment","6-month retention","Test velocity"]},
+ {id:"paid-media-specialist",name:"Paid Media Specialist",title:"Meta, Google, TikTok, LinkedIn",dept:"growth",reports:"Head of Growth",score:12,mission:"Acquire customers at a CPA or ROAS the client can scale.",skills:["ads-meta","google-ads-api-account-diagnostics","ads-attribution","ab-testing","ad-creative"],kpi:["CPA / ROAS / POAS","Wasted spend removed","Creative win rate"]},
+ {id:"seo-web-specialist",name:"SEO & Web Specialist",title:"SEO, AEO, Shopify, CRO",dept:"growth",reports:"Head of Growth",score:10,mission:"More qualified organic traffic, more visitors converted.",skills:["seo-audit","ai-seo","schema","searchfit-seo:keyword-clustering","shopify-admin"],kpi:["Organic conversions","Cluster visibility","Landing page CVR"],fix:"Invokes a skill per section; Arabic and English URL per cluster."},
+ {id:"lifecycle-crm-specialist",name:"Lifecycle & CRM",title:"Email, WhatsApp, SMS, CRM",dept:"growth",reports:"Head of Growth",score:11,mission:"Turn leads and first buyers into repeat revenue.",skills:["emails","sms","referrals","churn-prevention","hubspot-sales:hubspot"],kpi:["Revenue per recipient","Repeat purchase rate","Deliverability"],fix:"Invokes CRM and automation skills even where WhatsApp is a gap."},
+ {id:"analytics-tracking-specialist",name:"Analytics & Tracking",title:"GA4, GTM, CAPI, attribution",dept:"growth",reports:"Head of Growth",score:11,mission:"Every decision based on data we can trust.",skills:["conversion-tracking","attribution","data:build-dashboard","product-tracking-skills:product-tracking-audit-current-tracking"],kpi:["Tracking accuracy","On-time reports"],fix:"Confirmed only after reading the platform doc directly."},
+ {id:"head-of-sales",name:"Head of Sales",title:"New business lead",dept:"sales",mgr:true,reports:"Ibrahim",score:12,mission:"Fill the agency with profitable, well-fit retainer clients.",skills:["sales:call-prep","sales:pipeline-review","sales:handle-objection","sales-enablement","revops"],kpi:["Win rate","Average retainer","Client fit at 90 days"]},
+ {id:"sales-development-rep",name:"Sales Development Rep",title:"Prospecting and outbound",dept:"sales",reports:"Head of Sales",score:11,mission:"Book qualified discovery calls with ICP-fit companies.",skills:["cold-email","prospecting","sales:draft-outreach","small-business:lead-finder"],kpi:["Positive reply rate","Meetings booked","Inbound response time"],fix:"Opt-out line on every touch, including the breakup email."},
+ {id:"proposal-pricing-strategist",name:"Proposal & Pricing",title:"Packages, SOWs, pricing",dept:"sales",reports:"Head of Sales",score:12,mission:"Turn qualified deals into clear, profitable proposals.",skills:["pricing","sales-enablement","small-business:proposal-builder","anthropic-skills:pptx"],kpi:["Proposal win rate","Margin per package"]},
+ {id:"creative-director",name:"Creative Director",title:"Concepts, brand, reviews",dept:"creative",mgr:true,reports:"Ibrahim",score:11,mission:"Creative that stops the scroll and moves the KPI.",skills:["ad-creative","brand-voice:enforce-voice","marketing-psychology","customer-research"],kpi:["Hook rate","CTR and CPA vs control","Creative win rate"],fix:"Cites platform spec pages for every ad spec."},
+ {id:"content-video-producer",name:"Content & Video Producer",title:"Reels, TikTok, UGC, design",dept:"creative",reports:"Creative Director",score:12,mission:"High-volume, platform-native content without losing quality.",skills:["anthropic-skills:video","anthropic-skills:social","canva:resize-for-social-media","influencer-marketing"],kpi:["Hook rate","Watch time","Cost per asset"]},
+ {id:"copywriter-localization",name:"Copywriter & Localization",title:"English, Arabic, German",dept:"creative",reports:"Creative Director",score:10,mission:"Words that sell, in the language the customer thinks in.",skills:["copywriting","copy-editing","marketing-psychology","brand-voice:enforce-voice"],kpi:["Copy CTR and CVR","Zero compliance rejections"],fix:"No body-focused framing in healthcare copy."},
+ {id:"client-success-manager",name:"Client Success Manager",title:"Accounts and customer service lead",dept:"cs",mgr:true,reports:"Ibrahim",score:11,mission:"Keep clients informed, happy and growing.",skills:["customer-success-manager","customer-support:customer-escalation","sales:renewal-radar","churn-prevention"],kpi:["Retention","Net revenue retention","Escalation time"],fix:"Promised dates follow the client's working week."},
+ {id:"customer-support-specialist",name:"Customer Support",title:"Tickets, replies, reviews",dept:"cs",reports:"Client Success Manager",score:11,mission:"Fast, accurate, human answers in the customer's language.",skills:["customer-support:ticket-triage","customer-support:draft-response","customer-support:kb-article"],kpi:["First response time","First-contact resolution"],fix:"Applies the client market's privacy law; names its KPI."},
+ {id:"hr-director",name:"HR Director",title:"People & Talent lead",dept:"hr",mgr:true,reports:"Ibrahim",score:12,mission:"The smallest fully trained team that delivers every service profitably.",skills:["human-resources:org-planning","human-resources:performance-review","human-resources:recruiting-pipeline"],kpi:["100% of roles test-passed","Zero duplicated roles"]},
+ {id:"talent-architect",name:"Talent Architect",title:"Role design and skill sourcing",dept:"hr",reports:"HR Director",score:12,mission:"Every hire gets the best trustworthy skills available.",skills:["anthropic-skills:find-skills","skill-creator","security-and-hardening"],kpi:["Skill coverage per role","Zero unsafe skills"]},
+ {id:"learning-development-lead",name:"L&D Lead",title:"Training and testing",dept:"hr",reports:"HR Director",score:11,mission:"No agent touches client work until it is proven.",skills:["human-resources:performance-review","operations:process-doc","skill-creator"],kpi:["First-attempt pass rate","Repeat-mistake rate"]},
+ {id:"it-manager",name:"IT Manager",title:"Stack, access, security",dept:"it",mgr:true,reports:"Ibrahim",score:10,mission:"Tools that work, stay secure and pay for themselves.",skills:["security-and-hardening","operations:risk-assessment","engineering:incident-response"],kpi:["Connector health","Zero credential leaks","Stack cost per client"],fix:"Invokes security and risk skills on every checklist."},
+ {id:"martech-automation-engineer",name:"MarTech & Automation",title:"n8n, tracking, Shopify builds",dept:"it",reports:"IT Manager",score:10,mission:"Automate repetitive work and build measurable plumbing.",skills:["n8n-workflow-lifecycle-official","n8n-credentials-and-security-official","shopify-admin","conversion-tracking"],kpi:["Hours automated","Automation failure rate"],fix:"Certainty labels match what was checked this session."},
+ {id:"finance-manager",name:"Finance Manager",title:"Margins, cash, invoicing",dept:"fin",mgr:true,reports:"Ibrahim",score:11,mission:"Profitable, cash-positive and audit-ready.",skills:["small-business:cash-flow-snapshot","small-business:invoice-chase","finance:variance-analysis","anthropic-skills:xlsx"],kpi:["Gross margin","DSO","Cash runway"],fix:"Builds margin calculators with the xlsx skill."},
+ {id:"legal-compliance-counsel",name:"Legal & Compliance",title:"Contracts, privacy, ad policy",dept:"fin",reports:"Finance Manager",score:12,mission:"Protect the agency and clients from legal and policy risk.",skills:["legal:compliance-check","legal:review-contract","gdpr-dsgvo-expert","gdpr-data-handling"],kpi:["Zero policy rejections","100% contracts reviewed"]}
+];
+const deptName=id=>DEPTS.find(d=>d.id===id).name;
+const initials=n=>n.replace(/&/g,"").split(/\s+/).filter(w=>w&&!/^(of|and|the)$/i.test(w)).slice(0,2).map(w=>w[0]).join("").toUpperCase();
+const scoreCls=s=>s>=12?"s-top":s>=11?"s-mid":"s-edge";
+let current="head-of-growth", filter="all", query="";
+
+function renderFilters(){
+  const f=document.getElementById("filters");
+  const items=[{id:"all",name:"All departments"},...DEPTS.filter(d=>d.id!=="ceo")];
+  f.innerHTML=items.map(d=>`<button class="chip" type="button" data-f="${d.id}" aria-pressed="${filter===d.id}">${d.name}</button>`).join("");
+}
+function renderPlan(){
+  const p=document.getElementById("plan");
+  let html="";
+  DEPTS.forEach((d,i)=>{
+    const people=A.filter(a=>a.dept===d.id).sort((a,b)=>(b.mgr?1:0)-(a.mgr?1:0));
+    const q=query.toLowerCase();
+    const match=a=>!q||[a.name,a.title,...a.skills].join(" ").toLowerCase().includes(q);
+    const dim=(filter!=="all"&&filter!==d.id&&d.id!=="ceo")||(q&&!people.some(match));
+    const hl=filter===d.id;
+    html+=`<div class="room ${d.cls}${d.id==="ceo"?" ceo":""}${dim?" dim":""}${hl?" hl":""}" data-dept="${d.id}">
+      <div class="room-hd"><h2>${d.name}</h2><span class="mono">${d.code}</span></div>
+      <div class="desks">${people.map(a=>`<button class="desk${a.mgr?" mgr":""}" type="button" data-id="${a.id}" aria-current="${a.id===current}" ${a.human?'aria-disabled="true"':""} style="${q&&!match(a)?"opacity:.35":""}">
+        <span class="avatar" aria-hidden="true">${initials(a.name)}</span>
+        <span class="desk-txt"><span>${a.name}</span>${a.human?`<span class="mono" style="margin-top:3px">Human · CEO</span>`:`<span class="score ${scoreCls(a.score)}">${a.score}/12</span>`}</span>
+      </button>`).join("")}</div>
+      <span class="door" aria-hidden="true"></span>
+    </div>`;
+    if(i===2) html+=`<div class="corridor"><span class="mono">Main corridor</span><span class="mono">Requests enter at Operations Control</span></div>`;
+    if(i===5) html+=`<div class="corridor"><span class="mono">Support wing</span><span class="mono">People · Systems · Money</span></div>`;
+  });
+  p.innerHTML=html;
+}
+function renderPanel(){
+  const a=A.find(x=>x.id===current); const el=document.getElementById("panel");
+  const meter=a.human?"":`<div class="sec"><h4>Onboarding test</h4><div style="display:flex;justify-content:space-between;font-variant-numeric:tabular-nums"><span>${a.score>=11?"Passed":"Passed at threshold, retest scheduled"}</span><b>${a.score}/12</b></div><div class="meter${a.score<11?" edge":""}" aria-hidden="true">${Array.from({length:12},(_,i)=>`<i class="${i<a.score?"on":""}"></i>`).join("")}</div>${a.fix?`<p style="margin-top:8px;color:var(--muted);font-size:13.5px">Retraining applied: ${a.fix}</p>`:""}</div>`;
+  const manages=A.filter(x=>x.reports===a.name||(a.id==="ibrahim"&&x.reports==="Ibrahim")).map(x=>x.name);
+  el.innerHTML=`<div class="panel-hd"><span class="mono">${deptName(a.dept)} · ${a.mgr?"Manager":"Specialist"}</span><h3>${a.name}</h3><span style="color:var(--muted)">${a.title}</span></div>
+  <div class="panel-bd">
+    <div class="sec"><h4>Mission</h4><p>${a.mission}</p></div>
+    <dl class="kv">${a.reports?`<dt>Reports to</dt><dd>${a.reports}</dd>`:""}${manages.length?`<dt>Manages</dt><dd>${manages.join(", ")}</dd>`:""}<dt>KPIs</dt><dd>${a.kpi.join(" · ")}</dd></dl>
+    ${a.skills.length?`<div class="sec"><h4>Key skills</h4><div class="tags">${a.skills.map(s=>`<span class="tag">${s}</span>`).join("")}</div></div>`:""}
+    ${meter}
+    ${a.human?`<div class="sec"><h4>Approves</h4><p>Ad spend and budgets, irreversible actions, contracts, access and credentials, and every ad creation brief.</p></div>`:`<div class="sec"><h4>Give this agent a task</h4><div class="call"><code id="cmd">Use the ${a.id} agent to </code><button class="btn" type="button" id="copy">Copy</button></div></div>`}
+  </div>`;
+  const c=document.getElementById("copy");
+  if(c) c.onclick=()=>{const t=document.getElementById("cmd").textContent;
+    const done=()=>{c.textContent="Copied";setTimeout(()=>c.textContent="Copy",1400)};
+    try{navigator.clipboard.writeText(t).then(done).catch(()=>selectCmd())}catch(e){selectCmd()}};
+}
+function selectCmd(){const r=document.createRange();r.selectNodeContents(document.getElementById("cmd"));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+function renderAll(){renderFilters();renderPlan();renderPanel()}
+document.addEventListener("click",e=>{
+  const f=e.target.closest("[data-f]"); if(f){filter=f.dataset.f;renderFilters();renderPlan();return}
+  const d=e.target.closest(".desk"); if(d){current=d.dataset.id;renderPlan();renderPanel();
+    if(innerWidth<=1020) document.getElementById("panel").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});}
+});
+document.getElementById("q").addEventListener("input",e=>{query=e.target.value.trim();renderPlan()});
+renderAll();
+</script>
