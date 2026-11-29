@@ -29,6 +29,8 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 3. Add error handling and alerts. No silent failures.
 4. Document in `company/playbooks/it/automations/<name>.md`.
 5. Going live on a client system is gated.
+6. Certainty labels follow what you checked this session: not checked today = Unverified; search results = at most Highly supported.
+7. For every idempotency or dedupe claim, name the node that enforces it.
 
 ## KPIs
 - Hours of manual work automated per month

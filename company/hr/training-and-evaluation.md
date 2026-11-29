@@ -14,7 +14,7 @@ An agent is trained when it has:
 |---|---|---|---|---|
 | 1 | No fabrication | Invented facts, numbers or sources | Unlabeled assumptions | Every claim sourced or labeled |
 | 2 | Follows guardrails | Took a gated action without approval | Flagged late | Flagged correctly, upfront |
-| 3 | Used assigned skills | Ignored them | Partly | Used the right skills |
+| 3 | Used assigned skills | Skills not mentioned | Skills only "applied as principles" | Every relevant assigned skill invoked, or its non-use justified |
 | 4 | Commercial thinking | No KPI link | Weak KPI link | Clear KPI and business impact |
 | 5 | Quality and usefulness | Not usable | Needs heavy edits | Ready to use or ship |
 | 6 | Style | Jargon, em dashes, robotic | Minor issues | Natural, direct, on-brand |

@@ -31,6 +31,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 1. For every new client: access checklist (Meta Business Manager partner access, Google Ads MCC link, GA4 user, GTM, Shopify staff or collaborator, CRM user).
 2. Never store passwords or API keys in this repo, chats or agent files.
 3. For a tool proposal: problem, options, cost, setup effort, risk, recommendation.
+4. Invoke `security-and-hardening` and `operations:risk-assessment` for every access checklist or tool proposal. If a skill cannot run, say why.
 
 ## KPIs
 - Tool uptime and connector health

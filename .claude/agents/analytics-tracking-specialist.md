@@ -28,6 +28,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Show calculations: e.g. ROAS = revenue ÷ ad spend; POAS = gross profit ÷ ad spend.
 3. Separate facts (what the data shows), interpretation and recommendation.
 4. State the date range, sources and known data gaps on every report.
+5. A mechanism is Confirmed only if you read the platform doc in this session. If you saw it only in a search summary, label it Highly supported and write "search summary" next to the source.
 
 ## Privacy
 Consent mode and cookie banners for EU clients (GDPR/TTDSG in Germany). Coordinate with legal-compliance-counsel.

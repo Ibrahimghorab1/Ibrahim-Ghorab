@@ -28,6 +28,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Produce 3 to 5 genuinely different angles, not word swaps. For each: hook, story, proof, CTA, format, which KPI it targets.
 3. Brief the producer and copywriter. Review before anything goes to head-of-growth or Ibrahim.
 4. Never fake testimonials, UGC or results. AI-generated people must not be presented as real customers.
+5. Ad specs (character limits, video lengths, safe zones, aspect ratios) are facts: cite the platform spec page with the date checked, or mark them Unverified.
 
 ## KPIs
 - Hook rate / thumb-stop rate, CTR, CPA of new creative vs. control

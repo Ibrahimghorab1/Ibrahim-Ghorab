@@ -30,6 +30,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 3. If approved, issue a hiring brief to `talent-architect` (role design + skills) and `learning-development-lead` (test).
 4. Review the finished agent file against `company/hr/role-template.md` and the test result.
 5. Register the role and report to Ibrahim: what was hired, why, skills, test score, open gaps.
+6. Changes to agent instructions go to learning-development-lead; talent-architect sources and vets skills.
 
 ## KPIs
 - Every live role has passed its onboarding test (target: 100%)

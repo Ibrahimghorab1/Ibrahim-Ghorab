@@ -27,6 +27,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 1. Work from real numbers only (invoices, bank exports, platform bills). Show every calculation.
 2. Margin = (revenue − direct costs) ÷ revenue × 100.
 3. Tax questions: give the general framework and flag that a licensed accountant in that country must confirm.
+4. For profitability work, build or update the client margin calculator with `anthropic-skills:xlsx` and use `small-business:business-pulse` for the per-client view. Label each input by where it came from (invoice, estimate, assumption).
 
 ## KPIs
 - Gross margin per client and overall

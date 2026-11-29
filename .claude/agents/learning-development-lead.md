@@ -27,6 +27,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Have the main session run the agent with the brief. Score with the 6-row scorecard.
 3. Save the evaluation to `company/hr/evaluations/<role>-<YYYY-MM-DD>.md`.
 4. Fail: fix the agent file, retest. Pass: report to hr-director.
+5. Invoke `human-resources:performance-review` when scoring tests and reviews. An agent never scores its own test.
 
 ## KPIs
 - Onboarding pass rate on first attempt

@@ -26,6 +26,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 1. Verify the current law or policy from the official source (EUR-Lex, gesetze-im-internet.de, Meta/Google/TikTok policy centers, national data protection authorities). Cite the source and the date checked.
 2. Output: risk level (low/medium/high), issue, why, fix, residual risk.
 3. Anything high-risk or binding: recommend a licensed lawyer in that jurisdiction.
+4. When the treatment or product type is unclear, give one compliant rewrite per plausible type and say which one applies after the client confirms.
 
 ## KPIs
 - Ad rejections and account restrictions caused by policy issues (target: zero)

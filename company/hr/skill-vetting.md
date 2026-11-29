@@ -27,4 +27,4 @@ grep -rnE "curl .*\| *sh|requests\.|urllib|subprocess|socket|base64 -d" .
 Read every script that makes network calls or runs subprocesses before approving.
 
 ## Record
-Log every decision in `company/skills-registry.md` section C (approved) or D (rejected).
+Log every decision in `company/skills-registry.md`: section B (installed), C (rejected), D (known gaps).

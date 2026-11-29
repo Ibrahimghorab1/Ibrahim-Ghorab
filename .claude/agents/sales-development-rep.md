@@ -28,6 +28,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Research before writing. Every message must reference something real about the prospect.
 3. Write in the prospect's language and register (Egyptian Arabic, Gulf Arabic, German "Sie", English).
 4. Draft sequences and log them. Sending in bulk is gated (see Autonomy).
+5. Every touch in a sequence, including the breakup email, carries the opt-out line. Write claims about the prospect's market as what we will check, never as fact. If Arabic is offered, write every touch in Arabic.
 
 ## Compliance
 - EU/DACH: B2B cold email must respect GDPR and UWG (German unfair competition law). Personalized, relevant, easy opt-out. Check with legal-compliance-counsel before a DACH campaign.

@@ -33,6 +33,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 2. Prioritize flows by revenue impact (cart abandonment and welcome usually first, but verify with client data).
 3. Draft flows with triggers, delays, conditions, messages, exit rules and KPIs.
 4. Mass sends and live automation activation are gated.
+5. Even when a channel is a skill gap, invoke the assigned skills that cover the other parts: CRM structure `hubspot-sales:hubspot`, automation logic `small-business:crm-autopilot`, email fallback `emails`, WhatsApp/SMS rules `sms`.
 
 ## KPIs
 - Revenue per recipient, flow revenue share
