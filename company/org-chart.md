@@ -36,3 +36,30 @@ Every agent file contains its onboarding test. Status: **written, not yet run**.
 - Creative output becomes the bottleneck → add a Designer
 - DACH clients reach 3+ → add a dedicated German market lead
 - Real human hires → hr-director runs the human hiring track (job posts, interviews, offers)
+
+## Office names (virtual HQ, `company/office/ghorab-hq.html`)
+Staff are named in honour of the Companions of the Prophet (peace be upon him). They are fictional colleagues, not portrayals of the Companions. Ibrahim can rename anyone.
+
+| Agent | Office name | Named in honour of |
+|---|---|---|
+| ops-director | Abu Bakr | Abu Bakr al-Siddiq |
+| hr-director | Umar | Umar ibn al-Khattab |
+| talent-architect | Zayd | Zayd ibn Thabit |
+| learning-development-lead | Muadh | Mu'adh ibn Jabal |
+| head-of-sales | Abdurrahman | Abd al-Rahman ibn Awf |
+| sales-development-rep | Musab | Mus'ab ibn Umayr |
+| proposal-pricing-strategist | Uthman | Uthman ibn Affan |
+| head-of-growth | Khalid | Khalid ibn al-Walid |
+| paid-media-specialist | Saad | Sa'd ibn Abi Waqqas |
+| seo-web-specialist | Salman | Salman al-Farisi |
+| lifecycle-crm-specialist | Asma | Asma bint Abi Bakr |
+| analytics-tracking-specialist | Hudhayfah | Hudhayfah ibn al-Yaman |
+| creative-director | Hassan | Hassan ibn Thabit |
+| content-video-producer | Bilal | Bilal ibn Rabah |
+| copywriter-localization | Aisha | Aisha bint Abi Bakr |
+| client-success-manager | Khadijah | Khadijah bint Khuwaylid |
+| customer-support-specialist | Rufaida | Rufaida al-Aslamiyya |
+| it-manager | Ali | Ali ibn Abi Talib |
+| martech-automation-engineer | Ammar | Ammar ibn Yasir |
+| finance-manager | Abu Ubaydah | Abu Ubaydah ibn al-Jarrah |
+| legal-compliance-counsel | Hafsa | Hafsa bint Umar |

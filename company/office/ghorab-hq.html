@@ -2,239 +2,282 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: an architectural floor plan of one office level. Rooms = departments, desks = agents, side drawer = agent profile. */
+/* Layout: one office level drawn as lit sandstone rooms on a lapis night ground. Each desk is an illustrated workstation; the drawer shows the person's profile. Single deliberate look (works on light and dark hosts). */
 :root{
-  --paper:#EEF0EC; --room:#FFFFFF; --ink:#14202A; --muted:#5B6870; --line:#C5CCC6; --wall:#1E2C37;
-  --brass:#9C7536; --brass-soft:#F3EBDD; --ok:#2F7A55; --ok-soft:#E3F1E9; --warn:#9A6A12; --warn-soft:#F7EDD6;
-  --shadow:0 1px 2px rgba(20,32,42,.06),0 8px 24px rgba(20,32,42,.06);
-  --f-display:"Sora","Segoe UI",system-ui,sans-serif; --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --night:#0E1A2B; --night-2:#15263D; --text:#EEE6D3; --muted:#A9B4C2;
+  --sand:#EBDCB9; --sand-2:#E0CA9C; --floor:#C7AA76; --stone-ink:#3A2A17;
+  --gold:#D4A93A; --gold-deep:#A8801F; --lapis:#1F4E8C; --turq:#2BA39A; --carn:#B5432E; --linen:#F4EDDC;
+  --ok:#5FC08F; --warn:#E6B65A;
+  --f-display:"Cinzel","Trajan Pro",Georgia,serif; --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#0D1217; --room:#141B22; --ink:#E6EAE6; --muted:#97A3A9; --line:#2B353E; --wall:#C9D1CC;
-  --brass:#CFA766; --brass-soft:#2A2418; --ok:#6CC69A; --ok-soft:#15281F; --warn:#E2B460; --warn-soft:#2B2312;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#0D1217; --room:#141B22; --ink:#E6EAE6; --muted:#97A3A9; --line:#2B353E; --wall:#C9D1CC;
-  --brass:#CFA766; --brass-soft:#2A2418; --ok:#6CC69A; --ok-soft:#15281F; --warn:#E2B460; --warn-soft:#2B2312;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3); color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font:15px/1.55 var(--f-body);
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:32px 32px;background-attachment:fixed}
-body::after{content:"";position:fixed;inset:0;background:var(--paper);opacity:.82;pointer-events:none;z-index:-1}
-.wrap{max-width:1240px;margin:0 auto;display:grid;gap:22px}
-.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-header.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+body{background:var(--night);color:var(--text);font:15px/1.55 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:26px 48px;
+  background-image:radial-gradient(1200px 500px at 70% -10%,#1C3556 0%,transparent 60%)}
+.wrap{max-width:1280px;margin:0 auto;display:grid;gap:20px}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+header.top{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between}
 .brand{display:flex;gap:14px;align-items:center}
-.mark{width:46px;height:46px;border:2px solid var(--wall);display:grid;place-items:center;font:700 17px var(--f-display);color:var(--wall);position:relative}
-.mark::after{content:"";position:absolute;right:-2px;bottom:-2px;width:14px;height:14px;background:var(--brass)}
-h1{font:600 clamp(24px,3.2vw,34px)/1.1 var(--f-display);margin:0;letter-spacing:-.01em;text-wrap:balance}
+.seal{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:700 16px var(--f-display);color:var(--gold);box-shadow:inset 0 0 0 4px var(--night),inset 0 0 0 5px var(--gold-deep)}
+h1{font:700 clamp(24px,3.4vw,36px)/1.1 var(--f-display);margin:0;letter-spacing:.03em;color:var(--linen);text-wrap:balance}
 .sub{margin:4px 0 0;color:var(--muted)}
-.stats{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--wall);background:var(--room)}
-.stat{padding:10px 18px;border-right:1px solid var(--line);min-width:0}
+.stats{display:flex;flex-wrap:wrap;border:1px solid var(--gold-deep);background:var(--night-2)}
+.stat{padding:10px 18px;border-right:1px solid #2A3D57}
 .stat:last-child{border-right:0}
-.stat b{display:block;font:600 22px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+.stat b{display:block;font:600 22px/1.1 var(--f-body);font-variant-numeric:tabular-nums;color:var(--linen)}
+.frieze{height:12px;background:repeating-linear-gradient(90deg,var(--gold) 0 10px,var(--lapis) 10px 20px,var(--turq) 20px 30px,var(--carn) 30px 40px);opacity:.9}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:500 12.5px var(--f-body);border:1px solid var(--line);background:var(--room);color:var(--ink);padding:6px 11px;cursor:pointer;border-radius:999px}
-.chip[aria-pressed="true"]{background:var(--wall);color:var(--paper);border-color:var(--wall)}
-.chip:focus-visible,.desk:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
-.search{position:relative}
-.search input{font:14px var(--f-body);padding:8px 12px 8px 34px;border:1px solid var(--line);background:var(--room);color:var(--ink);width:min(260px,100%)}
-.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:var(--muted)}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
-.plan-frame{border:2px solid var(--wall);background:var(--room);padding:14px;box-shadow:var(--shadow);position:relative}
-.plan-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px;flex-wrap:wrap}
-.north{display:flex;align-items:center;gap:6px}
-.north svg{width:22px;height:22px}
-.plan{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0;border:1px solid var(--wall)}
-.room{border:1px solid var(--wall);margin:-.5px;padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0;position:relative;transition:opacity .2s,background .2s}
-.room.dim{opacity:.28}
-.room.hl{background:var(--brass-soft)}
-.room .door{position:absolute;width:26px;height:3px;background:var(--room);bottom:-2px;left:22px}
-.room-hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-.room h2{font:600 15px/1.2 var(--f-display);margin:0}
-.room-hd .mono{white-space:nowrap}
-.desks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.desk{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:9px 10px;border:1px solid var(--line);background:var(--room);min-width:0}
-.desk:hover{border-color:var(--brass)}
-.desk[aria-current="true"]{border-color:var(--brass);box-shadow:inset 3px 0 0 var(--brass)}
-.avatar{flex:none;width:32px;height:32px;display:grid;place-items:center;font:600 12px var(--f-mono);border:1px solid var(--wall);color:var(--wall)}
-.mgr .avatar{background:var(--wall);color:var(--room)}
-.desk-txt{min-width:0;display:grid}
-.desk-txt span:first-child{font-weight:600;font-size:13px;line-height:1.25;overflow-wrap:anywhere}
-.score{font:500 11px var(--f-mono);font-variant-numeric:tabular-nums;justify-self:start;padding:1px 6px;margin-top:3px;border-radius:3px}
-.s-top{background:var(--ok-soft);color:var(--ok)} .s-mid{background:var(--ok-soft);color:var(--ok)} .s-edge{background:var(--warn-soft);color:var(--warn)}
-.ceo .desk{cursor:default}
-.r-ceo{grid-column:span 3} .r-ops{grid-column:span 3} .r-growth{grid-column:span 6}
-.r-sales{grid-column:span 4} .r-creative{grid-column:span 4} .r-cs{grid-column:span 4}
-.r-hr{grid-column:span 4} .r-it{grid-column:span 4} .r-fin{grid-column:span 4}
-.corridor{grid-column:1/-1;padding:7px 14px;border:1px dashed var(--line);margin:-.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-aside.panel{position:sticky;top:max(16px,env(safe-area-inset-top,0px));border:2px solid var(--wall);background:var(--room);box-shadow:var(--shadow);display:grid}
-.panel-hd{padding:18px 18px 14px;border-bottom:1px solid var(--line);display:grid;gap:6px}
-.panel-hd h3{font:600 20px/1.2 var(--f-display);margin:0;text-wrap:balance}
-.panel-bd{padding:16px 18px 18px;display:grid;gap:16px}
-.kv{display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px 10px;font-size:13.5px}
-.kv dt{color:var(--muted)} .kv dd{margin:0;overflow-wrap:anywhere}
-.sec h4{margin:0 0 6px;font:500 11.5px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.sec p{margin:0;max-width:65ch}
+.legend{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:12.5px;color:var(--muted)}
+.btn{font:600 12.5px var(--f-body);border:1px solid var(--gold);background:transparent;color:var(--gold);padding:7px 12px;cursor:pointer}
+.btn.solid{background:var(--gold);color:var(--night)}
+.btn:focus-visible,.ws:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px;align-items:start}
+.floor{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.room{position:relative;min-width:0;background:linear-gradient(180deg,var(--sand) 0%,var(--sand-2) 100%);border:3px solid #6B4E25;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:0 12px 14px;color:var(--stone-ink)}
+.room::before{content:"";display:block;height:10px;margin:0 -12px 10px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,var(--lapis) 8px 16px,var(--linen) 16px 18px,var(--turq) 18px 26px,var(--linen) 26px 28px)}
+.room::after{content:"";position:absolute;inset:10px auto 0 0;width:8px;background:linear-gradient(90deg,#CDB487,#E7D6AE,#CDB487)}
+.room-hd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.room h2{font:700 14px/1.2 var(--f-display);letter-spacing:.06em;margin:0;color:#4A3416}
+.room .code{font:500 11px var(--f-mono);color:#7A5E33;white-space:nowrap}
+.desks{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px 10px}
+.ws::before{content:"";position:absolute;left:-4px;right:-4px;top:58%;height:30%;background:linear-gradient(180deg,var(--floor),#B9996A);border-radius:6px;z-index:0}
+.ws>*{position:relative;z-index:1}
+.r-ceo{grid-column:span 3}.r-ops{grid-column:span 3}.r-growth{grid-column:span 6}
+.r-sales,.r-creative,.r-cs,.r-hr,.r-it,.r-fin{grid-column:span 4}
+.ws{all:unset;cursor:pointer;display:grid;justify-items:center;position:relative;padding-top:30px;min-width:0}
+.ws svg{width:100%;max-width:210px;height:auto;display:block;overflow:visible}
+.ws>.bubble{position:absolute;z-index:2}
+.ws:hover svg{filter:drop-shadow(0 0 6px rgba(212,169,58,.55))}
+.ws[aria-current="true"] .cart{background:var(--gold);color:var(--night);border-color:var(--gold-deep)}
+.bubble{position:absolute;top:0;left:50%;transform:translateX(-50%);max-width:94%;background:#FFFDF6;color:#2A2014;border:1px solid #CDB487;font:500 11px/1.3 var(--f-body);padding:4px 8px;border-radius:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .35s}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-5px;width:8px;height:8px;background:#FFFDF6;border-right:1px solid #CDB487;border-bottom:1px solid #CDB487;transform:translateX(-50%) rotate(45deg)}
+.bubble.fade{opacity:0}
+.cart{margin-top:4px;display:inline-flex;align-items:center;gap:6px;max-width:100%;border:2px solid #8C6A2F;border-radius:999px;padding:2px 12px 2px 10px;background:#F6ECD3;color:#3A2A17;font:700 12.5px var(--f-display);letter-spacing:.04em;position:relative}
+.cart::after{content:"";width:3px;align-self:stretch;background:#8C6A2F;margin-left:4px;border-radius:2px}
+.cart span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.role{font:500 11.5px/1.3 var(--f-body);color:#5A4524;text-align:center;margin-top:3px;max-width:100%;overflow-wrap:anywhere}
+.score{font:500 10.5px var(--f-mono);padding:0 5px;border-radius:3px;margin-left:4px;font-variant-numeric:tabular-nums}
+.s-ok{background:#DCEFE3;color:#22663F}.s-edge{background:#F6E6C3;color:#7A520B}
+aside.panel{position:sticky;top:max(16px,env(safe-area-inset-top,0px));background:var(--night-2);border:1px solid var(--gold-deep);display:grid}
+.panel-hd{padding:18px;border-bottom:1px solid #2A3D57;display:grid;gap:6px}
+.panel-hd h3{font:700 22px/1.15 var(--f-display);margin:0;color:var(--linen);letter-spacing:.03em}
+.panel-bd{padding:16px 18px 18px;display:grid;gap:15px}
+.sec h4{margin:0 0 6px;font:500 11px var(--f-mono);letter-spacing:.07em;text-transform:uppercase;color:var(--gold)}
+.sec p{margin:0;max-width:62ch}
+.kv{display:grid;grid-template-columns:92px minmax(0,1fr);gap:6px 10px;font-size:13.5px}
+.kv dt{color:var(--muted)}.kv dd{margin:0;overflow-wrap:anywhere}
 .tags{display:flex;flex-wrap:wrap;gap:5px}
-.tag{font:12px var(--f-mono);padding:3px 7px;border:1px solid var(--line);background:var(--paper);overflow-wrap:anywhere}
+.tag{font:12px var(--f-mono);padding:3px 7px;border:1px solid #2F4663;background:var(--night);overflow-wrap:anywhere}
 .meter{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin-top:6px}
-.meter i{height:8px;background:var(--line)} .meter i.on{background:var(--ok)} .meter.edge i.on{background:var(--warn)}
-.call{display:flex;gap:8px;align-items:stretch}
-.call code{flex:1;min-width:0;font:12.5px/1.45 var(--f-mono);background:var(--paper);border:1px solid var(--line);padding:8px 10px;overflow-wrap:anywhere}
-.btn{font:600 12.5px var(--f-body);border:1px solid var(--wall);background:var(--wall);color:var(--room);padding:0 12px;cursor:pointer}
-.legend{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.legend span{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;color:var(--muted)}
-.legend i{width:12px;height:12px;display:inline-block;border:1px solid var(--wall)}
-.legend i.m{background:var(--wall)}
-.rules{border:1px solid var(--line);background:var(--room);padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.rules div{min-width:0} .rules b{display:block;font:600 14px var(--f-display);margin-bottom:2px}
-.rules p{margin:0;color:var(--muted);font-size:13.5px}
-@media (max-width:1020px){.layout{grid-template-columns:1fr} aside.panel{position:static}}
-@media (max-width:760px){.plan{grid-template-columns:1fr}.plan>.room,.corridor{grid-column:1/-1}.stat{padding:8px 12px}.stat b{font-size:18px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.meter i{height:7px;background:#2A3D57}.meter i.on{background:var(--ok)}.meter.edge i.on{background:var(--warn)}
+.rename{display:flex;gap:8px}
+.rename input{flex:1;min-width:0;font:14px var(--f-body);padding:7px 10px;background:var(--night);color:var(--text);border:1px solid #2F4663}
+.call{display:flex;gap:8px}
+.call code{flex:1;min-width:0;font:12.5px/1.45 var(--f-mono);background:var(--night);border:1px solid #2F4663;padding:8px 10px;overflow-wrap:anywhere}
+.note{font-size:12.5px;color:var(--muted)}
+.foot{border:1px solid #2A3D57;background:var(--night-2);padding:14px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.foot b{display:block;font:700 13px var(--f-display);letter-spacing:.05em;color:var(--gold);margin-bottom:2px}
+.foot p{margin:0;color:var(--muted);font-size:13.5px}
+/* animation */
+.hand{animation:type .42s ease-in-out infinite alternate;transform-box:fill-box}
+.hand.r{animation-delay:.21s}
+@keyframes type{from{transform:translateY(0)}to{transform:translateY(-2.6px)}}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5.5s infinite}
+@keyframes blink{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.head{animation:bob 4.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(1px)}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 2.8s ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+.steam{animation:steam 3s ease-in-out infinite;opacity:.6}
+@keyframes steam{0%{transform:translateY(2px);opacity:0}50%{opacity:.6}100%{transform:translateY(-5px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.hand,.eyes,.head,.bar,.steam{animation:none!important}.bubble{transition:none}}
+@media (max-width:1060px){.layout{grid-template-columns:1fr}aside.panel{position:static}}
+@media (max-width:820px){.floor{grid-template-columns:1fr}.floor>.room{grid-column:1/-1}}
 </style>
 
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <div class="mark" aria-hidden="true">GG</div>
+      <div class="seal" aria-hidden="true">GG</div>
       <div>
-        <div class="mono">Headquarters · Level 1 · Remote-first AI office</div>
+        <div class="mono">Headquarters · Level 1 · House of Growth</div>
         <h1>Ghorab Growth Co.</h1>
         <p class="sub">Digital marketing and growth for Egypt, the GCC, DACH and global brands.</p>
       </div>
     </div>
     <div class="stats" role="list">
-      <div class="stat" role="listitem"><b>21</b><span class="mono">Agents</span></div>
+      <div class="stat" role="listitem"><b>22</b><span class="mono">People</span></div>
       <div class="stat" role="listitem"><b>8</b><span class="mono">Departments</span></div>
       <div class="stat" role="listitem"><b>43</b><span class="mono">Vetted skills</span></div>
       <div class="stat" role="listitem"><b>21/21</b><span class="mono">Tests passed</span></div>
     </div>
   </header>
+  <div class="frieze" aria-hidden="true"></div>
 
   <div class="toolbar">
-    <div class="chips" id="filters" aria-label="Filter by department"></div>
-    <label class="search" for="q"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Find a teammate or skill" aria-label="Find a teammate or skill"></label>
+    <div class="legend"><span>Click anyone to open their profile.</span><span class="mono">Desk activity is illustrative</span></div>
+    <button class="btn" type="button" id="reset">Reset names</button>
   </div>
 
   <div class="layout">
-    <section class="plan-frame" aria-label="Office floor plan">
-      <div class="plan-head">
-        <div class="legend"><span><i class="m"></i>Manager desk</span><span><i></i>Specialist desk</span><span class="mono">Score = onboarding test, 29 Nov 2026</span></div>
-        <div class="north mono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 17 20 12 16 7 20Z" fill="currentColor" style="color:var(--brass)"/></svg>N</div>
-      </div>
-      <div class="plan" id="plan"></div>
-    </section>
-
+    <section class="floor" id="floor" aria-label="Office floor"></section>
     <aside class="panel" id="panel" aria-live="polite"></aside>
   </div>
 
-  <section class="rules" aria-label="House rules">
-    <div><b>Chain of command</b><p>You brief Ops. Managers plan and review. Specialists execute.</p></div>
+  <section class="foot" aria-label="House rules">
+    <div><b>Chain of command</b><p>You brief Abu Bakr in Operations. Managers plan and review. Specialists execute.</p></div>
     <div><b>Your sign-off</b><p>Spend, irreversible actions, contracts and access always come to you first.</p></div>
-    <div><b>No fabrication</b><p>No invented results, benchmarks or sources. Unverifiable means "I cannot confirm this".</p></div>
-    <div><b>Ad creation</b><p>Starts only on a brief from Ibrahim.</p></div>
+    <div><b>Amanah</b><p>No invented results, benchmarks or sources. Unverifiable means "I cannot confirm this".</p></div>
+    <div><b>About the names</b><p>Staff are named in honour of the Companions (may Allah be pleased with them). They are fictional colleagues, not portrayals of the Companions.</p></div>
   </section>
 </div>
 
 <script>
 const DEPTS=[
- {id:"ceo",name:"Founder's Office",code:"L1-01",cls:"r-ceo"},
- {id:"ops",name:"Operations Control",code:"L1-02",cls:"r-ops"},
- {id:"growth",name:"Growth Floor",code:"L1-03",cls:"r-growth"},
- {id:"sales",name:"Sales Room",code:"L1-04",cls:"r-sales"},
- {id:"creative",name:"Creative Studio",code:"L1-05",cls:"r-creative"},
- {id:"cs",name:"Client Success",code:"L1-06",cls:"r-cs"},
- {id:"hr",name:"People & Talent",code:"L1-07",cls:"r-hr"},
- {id:"it",name:"IT & MarTech",code:"L1-08",cls:"r-it"},
- {id:"fin",name:"Finance & Legal",code:"L1-09",cls:"r-fin"}
+ {id:"ceo",name:"Founder's Chamber",code:"L1-01",cls:"r-ceo",screen:"scroll"},
+ {id:"ops",name:"Operations Hall",code:"L1-02",cls:"r-ops",screen:"board"},
+ {id:"growth",name:"Growth Floor",code:"L1-03",cls:"r-growth",screen:"bars"},
+ {id:"sales",name:"Sales Room",code:"L1-04",cls:"r-sales",screen:"funnel"},
+ {id:"creative",name:"Creative Studio",code:"L1-05",cls:"r-creative",screen:"art"},
+ {id:"cs",name:"Client Success",code:"L1-06",cls:"r-cs",screen:"chat"},
+ {id:"hr",name:"People & Talent",code:"L1-07",cls:"r-hr",screen:"list"},
+ {id:"it",name:"IT & MarTech",code:"L1-08",cls:"r-it",screen:"code"},
+ {id:"fin",name:"Finance & Legal",code:"L1-09",cls:"r-fin",screen:"table"}
 ];
-const A=[
- {id:"ibrahim",name:"Ibrahim Ghorab",title:"Founder & CEO",dept:"ceo",mgr:true,human:true,reports:"",mission:"Sets direction, approves spend and commitments, assigns ad creation.",skills:[],kpi:["Agency revenue","Profit"]},
- {id:"ops-director",name:"Operations Director",title:"COO",dept:"ops",mgr:true,reports:"Ibrahim",score:10,mission:"Turns every request into owned, on-time tasks with a KPI.",skills:["operations:capacity-plan","operations:status-report","operations:risk-assessment","productivity:task-management"],kpi:["On-time delivery","Rework rate","Kickoff within 5 days"],fix:"Checks the org chart before assigning owners."},
- {id:"head-of-growth",name:"Head of Growth",title:"Marketing delivery lead",dept:"growth",mgr:true,reports:"Ibrahim",score:12,mission:"Profitable growth: traffic, conversion, revenue, retention, scale.",skills:["marketing:campaign-plan","marketing:performance-report","attribution","cro","launch"],kpi:["Client KPI attainment","6-month retention","Test velocity"]},
- {id:"paid-media-specialist",name:"Paid Media Specialist",title:"Meta, Google, TikTok, LinkedIn",dept:"growth",reports:"Head of Growth",score:12,mission:"Acquire customers at a CPA or ROAS the client can scale.",skills:["ads-meta","google-ads-api-account-diagnostics","ads-attribution","ab-testing","ad-creative"],kpi:["CPA / ROAS / POAS","Wasted spend removed","Creative win rate"]},
- {id:"seo-web-specialist",name:"SEO & Web Specialist",title:"SEO, AEO, Shopify, CRO",dept:"growth",reports:"Head of Growth",score:10,mission:"More qualified organic traffic, more visitors converted.",skills:["seo-audit","ai-seo","schema","searchfit-seo:keyword-clustering","shopify-admin"],kpi:["Organic conversions","Cluster visibility","Landing page CVR"],fix:"Invokes a skill per section; Arabic and English URL per cluster."},
- {id:"lifecycle-crm-specialist",name:"Lifecycle & CRM",title:"Email, WhatsApp, SMS, CRM",dept:"growth",reports:"Head of Growth",score:11,mission:"Turn leads and first buyers into repeat revenue.",skills:["emails","sms","referrals","churn-prevention","hubspot-sales:hubspot"],kpi:["Revenue per recipient","Repeat purchase rate","Deliverability"],fix:"Invokes CRM and automation skills even where WhatsApp is a gap."},
- {id:"analytics-tracking-specialist",name:"Analytics & Tracking",title:"GA4, GTM, CAPI, attribution",dept:"growth",reports:"Head of Growth",score:11,mission:"Every decision based on data we can trust.",skills:["conversion-tracking","attribution","data:build-dashboard","product-tracking-skills:product-tracking-audit-current-tracking"],kpi:["Tracking accuracy","On-time reports"],fix:"Confirmed only after reading the platform doc directly."},
- {id:"head-of-sales",name:"Head of Sales",title:"New business lead",dept:"sales",mgr:true,reports:"Ibrahim",score:12,mission:"Fill the agency with profitable, well-fit retainer clients.",skills:["sales:call-prep","sales:pipeline-review","sales:handle-objection","sales-enablement","revops"],kpi:["Win rate","Average retainer","Client fit at 90 days"]},
- {id:"sales-development-rep",name:"Sales Development Rep",title:"Prospecting and outbound",dept:"sales",reports:"Head of Sales",score:11,mission:"Book qualified discovery calls with ICP-fit companies.",skills:["cold-email","prospecting","sales:draft-outreach","small-business:lead-finder"],kpi:["Positive reply rate","Meetings booked","Inbound response time"],fix:"Opt-out line on every touch, including the breakup email."},
- {id:"proposal-pricing-strategist",name:"Proposal & Pricing",title:"Packages, SOWs, pricing",dept:"sales",reports:"Head of Sales",score:12,mission:"Turn qualified deals into clear, profitable proposals.",skills:["pricing","sales-enablement","small-business:proposal-builder","anthropic-skills:pptx"],kpi:["Proposal win rate","Margin per package"]},
- {id:"creative-director",name:"Creative Director",title:"Concepts, brand, reviews",dept:"creative",mgr:true,reports:"Ibrahim",score:11,mission:"Creative that stops the scroll and moves the KPI.",skills:["ad-creative","brand-voice:enforce-voice","marketing-psychology","customer-research"],kpi:["Hook rate","CTR and CPA vs control","Creative win rate"],fix:"Cites platform spec pages for every ad spec."},
- {id:"content-video-producer",name:"Content & Video Producer",title:"Reels, TikTok, UGC, design",dept:"creative",reports:"Creative Director",score:12,mission:"High-volume, platform-native content without losing quality.",skills:["anthropic-skills:video","anthropic-skills:social","canva:resize-for-social-media","influencer-marketing"],kpi:["Hook rate","Watch time","Cost per asset"]},
- {id:"copywriter-localization",name:"Copywriter & Localization",title:"English, Arabic, German",dept:"creative",reports:"Creative Director",score:10,mission:"Words that sell, in the language the customer thinks in.",skills:["copywriting","copy-editing","marketing-psychology","brand-voice:enforce-voice"],kpi:["Copy CTR and CVR","Zero compliance rejections"],fix:"No body-focused framing in healthcare copy."},
- {id:"client-success-manager",name:"Client Success Manager",title:"Accounts and customer service lead",dept:"cs",mgr:true,reports:"Ibrahim",score:11,mission:"Keep clients informed, happy and growing.",skills:["customer-success-manager","customer-support:customer-escalation","sales:renewal-radar","churn-prevention"],kpi:["Retention","Net revenue retention","Escalation time"],fix:"Promised dates follow the client's working week."},
- {id:"customer-support-specialist",name:"Customer Support",title:"Tickets, replies, reviews",dept:"cs",reports:"Client Success Manager",score:11,mission:"Fast, accurate, human answers in the customer's language.",skills:["customer-support:ticket-triage","customer-support:draft-response","customer-support:kb-article"],kpi:["First response time","First-contact resolution"],fix:"Applies the client market's privacy law; names its KPI."},
- {id:"hr-director",name:"HR Director",title:"People & Talent lead",dept:"hr",mgr:true,reports:"Ibrahim",score:12,mission:"The smallest fully trained team that delivers every service profitably.",skills:["human-resources:org-planning","human-resources:performance-review","human-resources:recruiting-pipeline"],kpi:["100% of roles test-passed","Zero duplicated roles"]},
- {id:"talent-architect",name:"Talent Architect",title:"Role design and skill sourcing",dept:"hr",reports:"HR Director",score:12,mission:"Every hire gets the best trustworthy skills available.",skills:["anthropic-skills:find-skills","skill-creator","security-and-hardening"],kpi:["Skill coverage per role","Zero unsafe skills"]},
- {id:"learning-development-lead",name:"L&D Lead",title:"Training and testing",dept:"hr",reports:"HR Director",score:11,mission:"No agent touches client work until it is proven.",skills:["human-resources:performance-review","operations:process-doc","skill-creator"],kpi:["First-attempt pass rate","Repeat-mistake rate"]},
- {id:"it-manager",name:"IT Manager",title:"Stack, access, security",dept:"it",mgr:true,reports:"Ibrahim",score:10,mission:"Tools that work, stay secure and pay for themselves.",skills:["security-and-hardening","operations:risk-assessment","engineering:incident-response"],kpi:["Connector health","Zero credential leaks","Stack cost per client"],fix:"Invokes security and risk skills on every checklist."},
- {id:"martech-automation-engineer",name:"MarTech & Automation",title:"n8n, tracking, Shopify builds",dept:"it",reports:"IT Manager",score:10,mission:"Automate repetitive work and build measurable plumbing.",skills:["n8n-workflow-lifecycle-official","n8n-credentials-and-security-official","shopify-admin","conversion-tracking"],kpi:["Hours automated","Automation failure rate"],fix:"Certainty labels match what was checked this session."},
- {id:"finance-manager",name:"Finance Manager",title:"Margins, cash, invoicing",dept:"fin",mgr:true,reports:"Ibrahim",score:11,mission:"Profitable, cash-positive and audit-ready.",skills:["small-business:cash-flow-snapshot","small-business:invoice-chase","finance:variance-analysis","anthropic-skills:xlsx"],kpi:["Gross margin","DSO","Cash runway"],fix:"Builds margin calculators with the xlsx skill."},
- {id:"legal-compliance-counsel",name:"Legal & Compliance",title:"Contracts, privacy, ad policy",dept:"fin",reports:"Finance Manager",score:12,mission:"Protect the agency and clients from legal and policy risk.",skills:["legal:compliance-check","legal:review-contract","gdpr-dsgvo-expert","gdpr-data-handling"],kpi:["Zero policy rejections","100% contracts reviewed"]}
+/* n: display name; g: m/f; hd: nemes | khat | hijab; sk: skin tone index; beard; after: namesake note */
+const P=[
+ {id:"ibrahim",n:"Ibrahim",role:"Founder & CEO (you)",dept:"ceo",mgr:1,g:"m",hd:"nemes",sk:1,beard:1,human:1,after:"",reports:"",mission:"Sets direction, approves spend and commitments, assigns ad creation.",skills:[],kpi:["Agency revenue","Profit"],tasks:["Reviewing this week's approvals","Planning Q1 targets","Reading the pipeline report"]},
+ {id:"ops-director",n:"Abu Bakr",role:"Operations Director",dept:"ops",mgr:1,g:"m",hd:"nemes",sk:3,beard:1,after:"Abu Bakr al-Siddiq, the Prophet's closest companion and first caliph.",reports:"Ibrahim",score:10,mission:"Turns every request into owned, on-time tasks with a KPI.",skills:["operations:capacity-plan","operations:status-report","operations:risk-assessment"],kpi:["On-time delivery","Rework rate"],tasks:["Writing task briefs","Updating the status board","Checking team capacity"]},
+ {id:"head-of-growth",n:"Khalid",role:"Head of Growth",dept:"growth",mgr:1,g:"m",hd:"nemes",sk:2,beard:1,after:"Khalid ibn al-Walid, the great strategist known as the Sword of Allah.",reports:"Ibrahim",score:12,mission:"Profitable growth: traffic, conversion, revenue, retention, scale.",skills:["marketing:campaign-plan","attribution","cro","launch"],kpi:["Client KPI attainment","Retention"],tasks:["Calculating break-even ROAS","Planning a channel mix","Reviewing the funnel"]},
+ {id:"paid-media-specialist",n:"Saad",role:"Paid Media Specialist",dept:"growth",g:"m",hd:"khat",sk:0,beard:0,after:"Sa'd ibn Abi Waqqas, the renowned archer: precise targeting.",reports:"Khalid",score:12,mission:"Acquire customers at a CPA or ROAS the client can scale.",skills:["ads-meta","google-ads-api-account-diagnostics","ab-testing"],kpi:["CPA / ROAS / POAS","Wasted spend removed"],tasks:["Auditing a Meta account","Writing a creative test plan","Checking frequency and CTR"]},
+ {id:"seo-web-specialist",n:"Salman",role:"SEO & Web Specialist",dept:"growth",g:"m",hd:"khat",sk:4,beard:1,after:"Salman al-Farisi, who proposed the trench: the engineer of structure.",reports:"Khalid",score:10,mission:"More qualified organic traffic, more visitors converted.",skills:["seo-audit","ai-seo","schema","shopify-admin"],kpi:["Organic conversions","Landing page CVR"],tasks:["Clustering Arabic keywords","Fixing hreflang","Drafting schema markup"]},
+ {id:"lifecycle-crm-specialist",n:"Asma",role:"Lifecycle & CRM",dept:"growth",g:"f",hd:"hijab",hc:"#2BA39A",sk:3,after:"Asma bint Abi Bakr, who carried provisions during the Hijra: nurturing every step.",reports:"Khalid",score:11,mission:"Turn leads and first buyers into repeat revenue.",skills:["emails","sms","referrals","churn-prevention"],kpi:["Repeat purchase rate","Revenue per recipient"],tasks:["Designing a WhatsApp flow","Segmenting the CRM","Writing a win-back email"]},
+ {id:"analytics-tracking-specialist",n:"Hudhayfah",role:"Analytics & Tracking",dept:"growth",g:"m",hd:"khat",sk:1,beard:0,after:"Hudhayfah ibn al-Yaman, trusted keeper of the Prophet's confidential information.",reports:"Khalid",score:11,mission:"Every decision based on data we can trust.",skills:["conversion-tracking","attribution","data:build-dashboard"],kpi:["Tracking accuracy","On-time reports"],tasks:["Checking CAPI deduplication","Building a dashboard","Reconciling Meta vs Shopify"]},
+ {id:"head-of-sales",n:"Abdurrahman",role:"Head of Sales",dept:"sales",mgr:1,g:"m",hd:"nemes",sk:4,beard:1,after:"Abd al-Rahman ibn Awf, the honest and successful merchant of Madinah.",reports:"Ibrahim",score:12,mission:"Fill the agency with profitable, well-fit retainer clients.",skills:["sales:call-prep","sales:pipeline-review","sales-enablement"],kpi:["Win rate","Average retainer"],tasks:["Preparing a discovery call","Reviewing the pipeline","Coaching on objections"]},
+ {id:"sales-development-rep",n:"Musab",role:"Sales Development Rep",dept:"sales",g:"m",hd:"khat",sk:2,beard:0,after:"Mus'ab ibn Umayr, the first envoy sent to Madinah: the first conversation.",reports:"Abdurrahman",score:11,mission:"Book qualified discovery calls with ICP-fit companies.",skills:["cold-email","prospecting","sales:draft-outreach"],kpi:["Meetings booked","Positive reply rate"],tasks:["Researching prospects","Writing a cold email","Triaging inbound leads"]},
+ {id:"proposal-pricing-strategist",n:"Uthman",role:"Proposal & Pricing",dept:"sales",g:"m",hd:"khat",sk:1,beard:1,after:"Uthman ibn Affan, the generous merchant known for fair dealing.",reports:"Abdurrahman",score:12,mission:"Turn qualified deals into clear, profitable proposals.",skills:["pricing","sales-enablement","small-business:proposal-builder"],kpi:["Proposal win rate","Margin per package"],tasks:["Modelling package margins","Writing a scope of work","Building a pitch deck"]},
+ {id:"creative-director",n:"Hassan",role:"Creative Director",dept:"creative",mgr:1,g:"m",hd:"nemes",sk:0,beard:1,after:"Hassan ibn Thabit, the poet of the Prophet: words that move people.",reports:"Ibrahim",score:11,mission:"Creative that stops the scroll and moves the KPI.",skills:["ad-creative","brand-voice:enforce-voice","marketing-psychology"],kpi:["Hook rate","Creative win rate"],tasks:["Developing campaign concepts","Reviewing a video cut","Writing a creative brief"]},
+ {id:"content-video-producer",n:"Bilal",role:"Content & Video Producer",dept:"creative",g:"m",hd:"khat",sk:2,beard:1,after:"Bilal ibn Rabah, the first muezzin, known for his beautiful voice.",reports:"Hassan",score:12,mission:"High-volume, platform-native content without losing quality.",skills:["anthropic-skills:video","anthropic-skills:social","influencer-marketing"],kpi:["Hook rate","Watch time"],tasks:["Scripting a TikTok","Building a shot list","Resizing for Reels"]},
+ {id:"copywriter-localization",n:"Aisha",role:"Copywriter & Localization",dept:"creative",g:"f",hd:"hijab",hc:"#1F4E8C",sk:4,after:"Aisha bint Abi Bakr, renowned for her eloquence and knowledge.",reports:"Hassan",score:10,mission:"Words that sell, in the language the customer thinks in.",skills:["copywriting","copy-editing","marketing-psychology"],kpi:["Copy CTR and CVR","Zero compliance rejections"],tasks:["Writing Gulf Arabic ads","Transcreating to German","Final copy edit"]},
+ {id:"client-success-manager",n:"Khadijah",role:"Client Success Manager",dept:"cs",mgr:1,g:"f",hd:"hijab",hc:"#B5432E",crown:1,sk:1,after:"Khadijah bint Khuwaylid, the trusted businesswoman and first to believe.",reports:"Ibrahim",score:11,mission:"Keep clients informed, happy and growing.",skills:["customer-success-manager","customer-support:customer-escalation","sales:renewal-radar"],kpi:["Retention","Net revenue retention"],tasks:["Preparing a client update","Scoring account health","Planning a renewal"]},
+ {id:"customer-support-specialist",n:"Rufaida",role:"Customer Support",dept:"cs",g:"f",hd:"hijab",hc:"#F4EDDC",sk:2,after:"Rufaida al-Aslamiyya, remembered for caring for the wounded: care first.",reports:"Khadijah",score:11,mission:"Fast, accurate, human answers in the customer's language.",skills:["customer-support:ticket-triage","customer-support:draft-response"],kpi:["First response time","First-contact resolution"],tasks:["Replying to comments","Triaging tickets","Updating the FAQ"]},
+ {id:"hr-director",n:"Umar",role:"HR Director",dept:"hr",mgr:1,g:"m",hd:"nemes",sk:4,beard:1,after:"Umar ibn al-Khattab, known for justice, who set up the state registers (diwan).",reports:"Ibrahim",score:12,mission:"The smallest fully trained team that delivers every service profitably.",skills:["human-resources:org-planning","human-resources:performance-review"],kpi:["100% of roles test-passed","Zero duplicated roles"],tasks:["Reviewing headcount","Approving a hiring brief","Updating the org chart"]},
+ {id:"talent-architect",n:"Zayd",role:"Talent Architect",dept:"hr",g:"m",hd:"khat",sk:0,beard:0,after:"Zayd ibn Thabit, the meticulous scribe who led the compiling of the Quran.",reports:"Umar",score:12,mission:"Every hire gets the best trustworthy skills available.",skills:["anthropic-skills:find-skills","skill-creator","security-and-hardening"],kpi:["Skill coverage per role","Zero unsafe skills"],tasks:["Searching the skills registry","Vetting a WhatsApp skill","Designing a new role"]},
+ {id:"learning-development-lead",n:"Muadh",role:"L&D Lead",dept:"hr",g:"m",hd:"khat",sk:3,beard:1,after:"Mu'adh ibn Jabal, sent by the Prophet to teach the people of Yemen.",reports:"Umar",score:11,mission:"No agent touches client work until it is proven.",skills:["human-resources:performance-review","operations:process-doc"],kpi:["First-attempt pass rate","Repeat-mistake rate"],tasks:["Scoring onboarding tests","Writing a playbook","Planning retests"]},
+ {id:"it-manager",n:"Ali",role:"IT Manager",dept:"it",mgr:1,g:"m",hd:"nemes",sk:2,beard:1,after:"Ali ibn Abi Talib, known for his knowledge and sound judgment.",reports:"Ibrahim",score:10,mission:"Tools that work, stay secure and pay for themselves.",skills:["security-and-hardening","operations:risk-assessment"],kpi:["Connector health","Zero credential leaks"],tasks:["Writing an access checklist","Fixing a connector","Reviewing tool costs"]},
+ {id:"martech-automation-engineer",n:"Ammar",role:"MarTech & Automation",dept:"it",g:"m",hd:"khat",sk:1,beard:0,after:"Ammar ibn Yasir, who carried bricks to build the Prophet's mosque: the builder.",reports:"Ali",score:10,mission:"Automate repetitive work and build measurable plumbing.",skills:["n8n-workflow-lifecycle-official","shopify-admin","conversion-tracking"],kpi:["Hours automated","Failure rate"],tasks:["Building an n8n workflow","Adding error handling","Testing a lead webhook"]},
+ {id:"finance-manager",n:"Abu Ubaydah",role:"Finance Manager",dept:"fin",mgr:1,g:"m",hd:"nemes",sk:3,beard:1,after:"Abu Ubaydah ibn al-Jarrah, named the trustworthy one (Amin) of this Ummah.",reports:"Ibrahim",score:11,mission:"Profitable, cash-positive and audit-ready.",skills:["small-business:cash-flow-snapshot","finance:variance-analysis","anthropic-skills:xlsx"],kpi:["Gross margin","Cash runway"],tasks:["Checking client margins","Forecasting cash flow","Reviewing invoices"]},
+ {id:"legal-compliance-counsel",n:"Hafsa",role:"Legal & Compliance",dept:"fin",g:"f",hd:"hijab",hc:"#D4A93A",sk:0,after:"Hafsa bint Umar, trusted keeper of the written Quran manuscript.",reports:"Abu Ubaydah",score:12,mission:"Protect the agency and clients from legal and policy risk.",skills:["legal:compliance-check","legal:review-contract","gdpr-dsgvo-expert"],kpi:["Zero policy rejections","Contracts reviewed"],tasks:["Checking health ad policy","Reviewing a contract","Drafting a DPA"]}
 ];
-const deptName=id=>DEPTS.find(d=>d.id===id).name;
-const initials=n=>n.replace(/&/g,"").split(/\s+/).filter(w=>w&&!/^(of|and|the)$/i.test(w)).slice(0,2).map(w=>w[0]).join("").toUpperCase();
-const scoreCls=s=>s>=12?"s-top":s>=11?"s-mid":"s-edge";
-let current="head-of-growth", filter="all", query="";
+const SKIN=["#D9A066","#C68B59","#A86B42","#8D5524","#B67A4B"];
+const CLOTH={growth:"#2BA39A",sales:"#B5432E",creative:"#8E5BB5",cs:"#B5432E",hr:"#1F4E8C",it:"#2F7FA8",fin:"#A8801F",ops:"#1F4E8C",ceo:"#D4A93A"};
+let names={}; try{names=JSON.parse(localStorage.getItem("gg-names")||"{}")}catch(e){names={}}
+const nameOf=p=>names[p.id]||p.n;
+let current="head-of-growth";
 
-function renderFilters(){
-  const f=document.getElementById("filters");
-  const items=[{id:"all",name:"All departments"},...DEPTS.filter(d=>d.id!=="ceo")];
-  f.innerHTML=items.map(d=>`<button class="chip" type="button" data-f="${d.id}" aria-pressed="${filter===d.id}">${d.name}</button>`).join("");
+function screen(kind,i){
+  const S=(x)=>x; let g="";
+  if(kind==="bars"||kind==="funnel"){for(let k=0;k<5;k++){const h=kind==="funnel"?20-k*3:8+((k*7+i*3)%13);g+=`<rect class="bar" style="animation-delay:${k*.3}s" x="${135+k*7}" y="${104-h}" width="5" height="${h}" fill="${kind==="funnel"?"#E6B65A":"#5FC08F"}"/>`}}
+  else if(kind==="code"){for(let k=0;k<5;k++)g+=`<rect x="${134+(k%2)*5}" y="${84+k*4}" width="${14+((k*5+i)%18)}" height="2" fill="${["#5FC08F","#E6B65A","#7CB7E8"][k%3]}"/>`}
+  else if(kind==="chat"){g+=`<rect x="134" y="84" width="22" height="6" rx="3" fill="#7CB7E8"/><rect x="146" y="93" width="24" height="6" rx="3" fill="#5FC08F"/><rect x="134" y="102" width="18" height="5" rx="2.5" fill="#7CB7E8"/>`}
+  else if(kind==="art"){g+=`<rect x="134" y="84" width="38" height="22" fill="#F0C97A"/><path d="M134 106 L148 92 L156 100 L162 95 L172 106Z" fill="#B5432E"/><circle cx="164" cy="89" r="3" fill="#FFF3C4"/>`}
+  else if(kind==="table"){for(let r=0;r<4;r++)for(let c=0;c<3;c++)g+=`<rect x="${134+c*13}" y="${84+r*5.5}" width="11" height="3.5" fill="${r===0?"#E6B65A":"#9FB3C8"}"/>`}
+  else if(kind==="board"){[0,1,2].forEach(c=>{for(let r=0;r<3-c%2;r++)g+=`<rect x="${135+c*13}" y="${85+r*7}" width="10" height="5" fill="${["#E6B65A","#7CB7E8","#5FC08F"][c]}"/>`})}
+  else if(kind==="list"){for(let k=0;k<5;k++)g+=`<circle cx="137" cy="${86+k*4.5}" r="1.3" fill="#5FC08F"/><rect x="141" y="${85+k*4.5}" width="${18+((k*7+i)%12)}" height="2" fill="#9FB3C8"/>`}
+  else {g+=`<rect x="134" y="84" width="38" height="22" fill="#F4EDDC"/>${[0,1,2,3].map(k=>`<rect x="138" y="${88+k*4.5}" width="${28-k*3}" height="1.8" fill="#8C6A2F"/>`).join("")}`}
+  return g;
 }
-function renderPlan(){
-  const p=document.getElementById("plan");
+function person(p,i){
+  const skin=SKIN[p.sk%SKIN.length], cloth=CLOTH[p.dept], uid="u"+i;
+  const isF=p.g==="f";
+  let back=`<rect x="68" y="58" width="64" height="72" rx="12" fill="#5A3E22"/><rect x="72" y="62" width="56" height="8" rx="4" fill="#D4A93A" opacity=".7"/>`;
+  let torso=`<path d="M62 150 Q62 96 100 92 Q138 96 138 150Z" fill="${isF?(p.hc==="#F4EDDC"?"#E8DDC4":"#F4EDDC"):"#F4EDDC"}"/>`+
+    (isF?`<path d="M62 150 Q62 96 100 92 Q138 96 138 150Z" fill="${p.hc}" opacity=".18"/>`:`<path d="M92 96 L108 96 L104 150 L96 150Z" fill="${cloth}"/>`);
+  const collar=[12,18,24].map((r,k)=>`<path d="M${100-r} 93 A ${r} ${r} 0 0 0 ${100+r} 93" fill="none" stroke="${["#D4A93A","#1F4E8C","#2BA39A"][k]}" stroke-width="5"/>`).join("")+
+    `<path d="M76 93 A 24 24 0 0 0 124 93" fill="none" stroke="#B5432E" stroke-width="1.6" stroke-dasharray="2 3"/>`;
+  let head="";
+  const face=(cy,r)=>`<circle cx="100" cy="${cy}" r="${r}" fill="${skin}"/>
+    <g class="eyes"><ellipse cx="94" cy="${cy}" rx="1.9" ry="2" fill="#221812"/><ellipse cx="106" cy="${cy}" rx="1.9" ry="2" fill="#221812"/></g>
+    <path d="M90 ${cy} l-3 .6 M110 ${cy} l3 .6" stroke="#221812" stroke-width="1.2"/>
+    <path d="M96 ${cy+8} Q100 ${cy+10.5} 104 ${cy+8}" fill="none" stroke="#5B2E1C" stroke-width="1.3" stroke-linecap="round"/>`;
+  if(p.hd==="hijab"){
+    head=`<path d="M100 36 C75 36 72 62 76 82 Q80 96 100 97 Q120 96 124 82 C128 62 125 36 100 36Z" fill="${p.hc}"/>
+      <path d="M100 36 C75 36 72 62 76 82 Q80 96 100 97 Q120 96 124 82 C128 62 125 36 100 36Z" fill="none" stroke="#000" stroke-opacity=".12"/>
+      ${face(64,13.5)}
+      <path d="M86 52 Q100 45 114 52" fill="none" stroke="#D4A93A" stroke-width="3"/>${p.crown?`<path d="M96 46 L100 40 L104 46Z" fill="#D4A93A"/><circle cx="100" cy="49" r="2" fill="#1F4E8C"/>`:`<circle cx="100" cy="48.5" r="1.8" fill="#2BA39A"/>`}`;
+  } else {
+    const beard=p.beard?`<path d="M85 64 Q87 82 100 84 Q113 82 115 64 Q111 74 100 75 Q89 74 85 64Z" fill="#2A1C12"/>`:"";
+    if(p.hd==="nemes"){
+      head=`<defs><pattern id="${uid}" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="3" fill="#D4A93A"/><rect y="3" width="6" height="3" fill="#1F4E8C"/></pattern></defs>
+        ${face(62,17)}${beard}
+        <path d="M80 60 Q80 36 100 36 Q120 36 120 60 L130 92 L115 90 L116 62 L84 62 L85 90 L70 92Z" fill="url(#${uid})"/>
+        <rect x="82" y="47" width="36" height="5" rx="2" fill="#D4A93A"/>
+        ${p.mgr&&p.dept==="ceo"?`<path d="M96 46 Q100 38 104 46" fill="none" stroke="#2BA39A" stroke-width="3"/>`:""}`;
+    } else {
+      head=`${face(62,17)}${beard}
+        <path d="M81 60 Q80 38 100 38 Q120 38 119 60 Q127 70 121 82 L117 62 L83 62 L79 82 Q73 70 81 60Z" fill="#F4EDDC"/>
+        <rect x="82" y="49" width="36" height="4" rx="2" fill="${cloth}"/>`;
+    }
+  }
+  const arms=`<path d="M72 104 Q74 116 87 118" fill="none" stroke="${isF?p.hc:"#F4EDDC"}" stroke-width="11" stroke-linecap="round"/>
+    <path d="M128 104 Q126 116 113 118" fill="none" stroke="${isF?p.hc:"#F4EDDC"}" stroke-width="11" stroke-linecap="round"/>
+    <g class="hand"><circle cx="88" cy="118" r="5" fill="${skin}"/><rect x="83" y="114" width="10" height="2.5" rx="1" fill="#D4A93A"/></g>
+    <g class="hand r"><circle cx="112" cy="118" r="5" fill="${skin}"/></g>`;
+  const deskTop=`<rect x="14" y="119" width="172" height="9" rx="2" fill="#8A5A34"/><rect x="18" y="128" width="164" height="30" fill="#6E4527"/>
+    <path d="M18 134 H182" stroke="#D4A93A" stroke-width="2" stroke-dasharray="8 4"/>`;
+  const keyboard=`<rect x="82" y="116" width="36" height="4" rx="1" fill="#2B2F3A"/>`;
+  const monitor=`<path d="M131 80 L175 77 L175 109 L131 108Z" fill="#1B2330"/><path d="M133 82 L173 79.5 L173 107 L133 106Z" fill="#0F1A28"/>
+    ${screen(DEPTS.find(d=>d.id===p.dept).screen,i)}
+    <rect x="149" y="109" width="8" height="10" fill="#2B2F3A"/><rect x="142" y="117" width="22" height="3" rx="1" fill="#2B2F3A"/>`;
+  const props=(i%3===0)?`<rect x="30" y="106" width="12" height="13" rx="2" fill="#F4EDDC"/><path d="M42 109 q5 2 0 6" stroke="#F4EDDC" stroke-width="2" fill="none"/><path class="steam" d="M34 102 q2 -4 0 -7 M38 102 q2 -4 0 -7" stroke="#fff" stroke-width="1.2" fill="none"/>`
+    :(i%3===1)?`<path d="M34 119 L36 96 M38 119 L44 92 M42 119 L33 94" stroke="#3F7D3A" stroke-width="2"/><ellipse cx="36" cy="96" rx="4" ry="2.5" fill="#6FA85A"/><ellipse cx="44" cy="92" rx="4" ry="2.5" fill="#6FA85A"/><ellipse cx="33" cy="94" rx="4" ry="2.5" fill="#6FA85A"/><rect x="30" y="111" width="16" height="8" rx="2" fill="#B5432E"/>`
+    :`<rect x="26" y="111" width="26" height="8" rx="4" fill="#EAD9B5" stroke="#8C6A2F"/><circle cx="26" cy="115" r="4" fill="#D8C291" stroke="#8C6A2F"/><circle cx="52" cy="115" r="4" fill="#D8C291" stroke="#8C6A2F"/>`;
+  return `<svg viewBox="0 0 200 160" role="img" aria-label="${nameOf(p)} working at a desk">${back}<g class="head">${torso}${collar}${head}</g>${monitor}${deskTop}${keyboard}${arms}${props}</svg>`;
+}
+function renderFloor(){
   let html="";
-  DEPTS.forEach((d,i)=>{
-    const people=A.filter(a=>a.dept===d.id).sort((a,b)=>(b.mgr?1:0)-(a.mgr?1:0));
-    const q=query.toLowerCase();
-    const match=a=>!q||[a.name,a.title,...a.skills].join(" ").toLowerCase().includes(q);
-    const dim=(filter!=="all"&&filter!==d.id&&d.id!=="ceo")||(q&&!people.some(match));
-    const hl=filter===d.id;
-    html+=`<div class="room ${d.cls}${d.id==="ceo"?" ceo":""}${dim?" dim":""}${hl?" hl":""}" data-dept="${d.id}">
-      <div class="room-hd"><h2>${d.name}</h2><span class="mono">${d.code}</span></div>
-      <div class="desks">${people.map(a=>`<button class="desk${a.mgr?" mgr":""}" type="button" data-id="${a.id}" aria-current="${a.id===current}" ${a.human?'aria-disabled="true"':""} style="${q&&!match(a)?"opacity:.35":""}">
-        <span class="avatar" aria-hidden="true">${initials(a.name)}</span>
-        <span class="desk-txt"><span>${a.name}</span>${a.human?`<span class="mono" style="margin-top:3px">Human · CEO</span>`:`<span class="score ${scoreCls(a.score)}">${a.score}/12</span>`}</span>
-      </button>`).join("")}</div>
-      <span class="door" aria-hidden="true"></span>
-    </div>`;
-    if(i===2) html+=`<div class="corridor"><span class="mono">Main corridor</span><span class="mono">Requests enter at Operations Control</span></div>`;
-    if(i===5) html+=`<div class="corridor"><span class="mono">Support wing</span><span class="mono">People · Systems · Money</span></div>`;
+  DEPTS.forEach(d=>{
+    const ppl=P.map((p,i)=>({p,i})).filter(x=>x.p.dept===d.id).sort((a,b)=>(b.p.mgr||0)-(a.p.mgr||0));
+    html+=`<div class="room ${d.cls}"><div class="room-hd"><h2>${d.name}</h2><span class="code">${d.code}</span></div><div class="desks">`+
+      ppl.map(({p,i})=>`<button class="ws" type="button" data-id="${p.id}" aria-current="${p.id===current}">
+        <span class="bubble" data-b="${p.id}">${p.tasks[0]}</span>${person(p,i)}
+        <span class="cart"><span>${nameOf(p)}</span>${p.human?"":`<em class="score ${p.score>=11?"s-ok":"s-edge"}" style="font-style:normal">${p.score}/12</em>`}</span>
+        <span class="role">${p.role}</span></button>`).join("")+`</div></div>`;
   });
-  p.innerHTML=html;
+  document.getElementById("floor").innerHTML=html;
 }
 function renderPanel(){
-  const a=A.find(x=>x.id===current); const el=document.getElementById("panel");
-  const meter=a.human?"":`<div class="sec"><h4>Onboarding test</h4><div style="display:flex;justify-content:space-between;font-variant-numeric:tabular-nums"><span>${a.score>=11?"Passed":"Passed at threshold, retest scheduled"}</span><b>${a.score}/12</b></div><div class="meter${a.score<11?" edge":""}" aria-hidden="true">${Array.from({length:12},(_,i)=>`<i class="${i<a.score?"on":""}"></i>`).join("")}</div>${a.fix?`<p style="margin-top:8px;color:var(--muted);font-size:13.5px">Retraining applied: ${a.fix}</p>`:""}</div>`;
-  const manages=A.filter(x=>x.reports===a.name||(a.id==="ibrahim"&&x.reports==="Ibrahim")).map(x=>x.name);
-  el.innerHTML=`<div class="panel-hd"><span class="mono">${deptName(a.dept)} · ${a.mgr?"Manager":"Specialist"}</span><h3>${a.name}</h3><span style="color:var(--muted)">${a.title}</span></div>
+  const p=P.find(x=>x.id===current), el=document.getElementById("panel");
+  const team=P.filter(x=>x.reports===(p.human?"Ibrahim":p.n)).map(nameOf);
+  const mgr=P.find(x=>x.n===p.reports);
+  el.innerHTML=`<div class="panel-hd"><span class="mono">${DEPTS.find(d=>d.id===p.dept).name} · ${p.mgr?"Manager":"Specialist"}</span><h3>${nameOf(p)}</h3><span style="color:var(--muted)">${p.role}</span></div>
   <div class="panel-bd">
-    <div class="sec"><h4>Mission</h4><p>${a.mission}</p></div>
-    <dl class="kv">${a.reports?`<dt>Reports to</dt><dd>${a.reports}</dd>`:""}${manages.length?`<dt>Manages</dt><dd>${manages.join(", ")}</dd>`:""}<dt>KPIs</dt><dd>${a.kpi.join(" · ")}</dd></dl>
-    ${a.skills.length?`<div class="sec"><h4>Key skills</h4><div class="tags">${a.skills.map(s=>`<span class="tag">${s}</span>`).join("")}</div></div>`:""}
-    ${meter}
-    ${a.human?`<div class="sec"><h4>Approves</h4><p>Ad spend and budgets, irreversible actions, contracts, access and credentials, and every ad creation brief.</p></div>`:`<div class="sec"><h4>Give this agent a task</h4><div class="call"><code id="cmd">Use the ${a.id} agent to </code><button class="btn" type="button" id="copy">Copy</button></div></div>`}
+    ${p.after?`<div class="sec"><h4>Named in honour of</h4><p>${p.after}</p></div>`:""}
+    <div class="sec"><h4>Mission</h4><p>${p.mission}</p></div>
+    <dl class="kv">${mgr?`<dt>Reports to</dt><dd>${nameOf(mgr)}</dd>`:""}${team.length?`<dt>Team</dt><dd>${team.join(", ")}</dd>`:""}<dt>KPIs</dt><dd>${p.kpi.join(" · ")}</dd></dl>
+    ${p.skills.length?`<div class="sec"><h4>Key skills</h4><div class="tags">${p.skills.map(s=>`<span class="tag">${s}</span>`).join("")}</div></div>`:""}
+    ${p.human?`<div class="sec"><h4>Approves</h4><p>Ad spend and budgets, irreversible actions, contracts, access and every ad creation brief.</p></div>`:
+    `<div class="sec"><h4>Onboarding test</h4><div style="display:flex;justify-content:space-between"><span>${p.score>=11?"Passed":"Passed at threshold, retest due"}</span><b style="font-variant-numeric:tabular-nums">${p.score}/12</b></div><div class="meter${p.score<11?" edge":""}" aria-hidden="true">${Array.from({length:12},(_,k)=>`<i class="${k<p.score?"on":""}"></i>`).join("")}</div></div>
+    <div class="sec"><h4>Give a task</h4><div class="call"><code id="cmd">Use the ${p.id} agent to </code><button class="btn solid" type="button" id="copy">Copy</button></div></div>`}
+    <div class="sec"><h4>Rename</h4><div class="rename"><input id="nm" value="${nameOf(p).replace(/"/g,"&quot;")}" aria-label="New name for ${p.role}"><button class="btn" type="button" id="save">Save</button></div>
+    <p class="note" style="margin-top:6px">Saved in this browser. To make a name permanent for everyone, ask Claude to update the office.</p></div>
   </div>`;
   const c=document.getElementById("copy");
-  if(c) c.onclick=()=>{const t=document.getElementById("cmd").textContent;
-    const done=()=>{c.textContent="Copied";setTimeout(()=>c.textContent="Copy",1400)};
-    try{navigator.clipboard.writeText(t).then(done).catch(()=>selectCmd())}catch(e){selectCmd()}};
+  if(c)c.onclick=()=>{const t=document.getElementById("cmd").textContent;try{navigator.clipboard.writeText(t).then(()=>{c.textContent="Copied";setTimeout(()=>c.textContent="Copy",1400)}).catch(sel)}catch(e){sel()}};
+  document.getElementById("save").onclick=()=>{const v=document.getElementById("nm").value.trim();if(!v)return;names[p.id]=v;try{localStorage.setItem("gg-names",JSON.stringify(names))}catch(e){}renderFloor();renderPanel()};
 }
-function selectCmd(){const r=document.createRange();r.selectNodeContents(document.getElementById("cmd"));const s=getSelection();s.removeAllRanges();s.addRange(r)}
-function renderAll(){renderFilters();renderPlan();renderPanel()}
-document.addEventListener("click",e=>{
-  const f=e.target.closest("[data-f]"); if(f){filter=f.dataset.f;renderFilters();renderPlan();return}
-  const d=e.target.closest(".desk"); if(d){current=d.dataset.id;renderPlan();renderPanel();
-    if(innerWidth<=1020) document.getElementById("panel").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});}
-});
-document.getElementById("q").addEventListener("input",e=>{query=e.target.value.trim();renderPlan()});
-renderAll();
+function sel(){const r=document.createRange();r.selectNodeContents(document.getElementById("cmd"));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+document.addEventListener("click",e=>{const w=e.target.closest(".ws");if(!w)return;current=w.dataset.id;
+  document.querySelectorAll(".ws").forEach(x=>x.setAttribute("aria-current",x.dataset.id===current));renderPanel();
+  if(innerWidth<=1060)document.getElementById("panel").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+document.getElementById("reset").onclick=()=>{names={};try{localStorage.removeItem("gg-names")}catch(e){}renderFloor();renderPanel()};
+let tick=0;
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  setInterval(()=>{tick++;P.forEach((p,i)=>{if((tick+i)%3)return;const b=document.querySelector(`[data-b="${p.id}"]`);if(!b)return;
+    b.classList.add("fade");setTimeout(()=>{b.textContent=p.tasks[(Math.floor((tick+i)/3))%p.tasks.length];b.classList.remove("fade")},350)})},2600);
+}
+renderFloor();renderPanel();
 </script>
