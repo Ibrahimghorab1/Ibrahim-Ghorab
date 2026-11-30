@@ -138,6 +138,8 @@ No market size, ad-spend benchmark, CPM, CPA or price-range figure appears in th
 
 ## Part C. Ranking for the first 90 days
 
+> **CEO decision 2026-11-30 (overrides the ranking below):** GCC first, mixed. GCC e-commerce and GCC aesthetic clinics are the lead segments; Egypt e-commerce is secondary for fast first logos. Note: this ranking was scored before the team knew Ibrahim has hands-on clinic marketing experience (fat-burn injections, DHI/FUE hair transplant, Endolift and related treatments), so clinic "Founder proof" was understated. Clinic outreach still waits for the compliance gate in `decisions.md`.
+
 ### Scoring method (Inference, my judgement, not data)
 Each segment scored 1 to 5 on: **Founder proof** (can we show real relevant experience?), **Language edge**, **Speed to close** (sales cycle and decision makers), **Ability to pay** (observable behaviour, not benchmarks), **Regulatory load** (5 = light), **Reach** (can Ibrahim's network and the SDR get meetings fast?). Max 30.
 

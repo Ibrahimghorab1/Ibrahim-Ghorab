@@ -1,0 +1,9 @@
+# CEO Decision Log
+
+| Date | Decision | Effect |
+|---|---|---|
+| 2026-11-30 | **First market: GCC first, mixed.** UAE e-commerce (Shopify fashion and footwear) and aesthetic clinics from day one. Egypt is the secondary market for fast first logos. DACH and Global: inbound only until day 90. | `launch-plan.md` section 3 stands. `icp.md` Part C ranking is overridden: GCC clinics and GCC e-commerce move to the top. |
+| 2026-11-30 | **Clinic proof:** Ibrahim's website is the public reference for his clinic marketing work. URL pending from Ibrahim. | Until the URL is confirmed and reviewed, no proposal or page may describe the clinic work beyond what that site shows. No invented clinic names, results or testimonials. |
+| 2026-11-30 | **Clinic compliance gate:** before any GCC clinic outreach or ad, legal-compliance-counsel (Hafsa) confirms current MOHAP / DHA advertising rules and Meta and Google health ad policy from official sources. | Clinic deals cannot launch ads until the gate is passed. |
+| 2026-11-30 | **Buffer:** stays on its current account and plan. | Revisit before connecting client channels. |
+| 2026-11-30 | **WhatsApp skill:** installed with safeguards (its figures are Unverified). | Lifecycle & CRM (Asma). |

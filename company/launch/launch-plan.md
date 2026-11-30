@@ -63,6 +63,8 @@ Service focus for launch: do not sell all six service lines at once. Lead with o
 
 ## 3. Which market to attack first
 
+> **Approved by Ibrahim 2026-11-30:** GCC first (e-commerce and clinics), Egypt secondary. Clinic proof reference: Ibrahim's website (URL pending). See `decisions.md`.
+
 **Recommendation: GCC (UAE first) as the primary market, Egypt as the secondary warm-network market, DACH and Global deferred to Phase 2 (after day 90) except for inbound.**
 Certainty: **Inference.** No market-size, CPC or pricing statistics are used, because we have none we can source today. The reasoning uses only known facts and logic.
 
