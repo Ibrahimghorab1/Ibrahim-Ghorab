@@ -29,7 +29,7 @@ All passed `company/hr/skill-vetting.md`. Installs = skills.sh count at sourcing
 | alirezarezvani/claude-skills | 30.6K | MIT | gdpr-dsgvo-expert, customer-success-manager, churn-prevention | Legal, Client Success, Lifecycle |
 | refoundai/lenny-skills | 1.5K | MIT | interviewing-evaluating-candidates | HR |
 | addyosmani/agent-skills | 121K | MIT | security-and-hardening | IT, HR |
-| shopify/shopify-ai-toolkit | 657 (official vendor) | MIT | shopify-admin | SEO & Web, MarTech |
+| shopify/shopify-ai-toolkit | 657 (official vendor) | MIT | shopify-admin (deprecated by Shopify, still usable for Admin GraphQL reference) | SEO & Web, MarTech |
 | n8n-io/skills | 633 (official vendor) | Apache-2.0 | n8n-workflow-lifecycle-official, n8n-credentials-and-security-official | MarTech, IT |
 
 Security scan at install: no hidden network calls. Only `skill-creator` runs subprocesses (`claude -p`, Anthropic official).
@@ -43,6 +43,7 @@ Security scan at install: no hidden network calls. Only `skill-creator` runs sub
 | antibrow/anti-detect-browser-skills | Detection-evasion tooling: policy and ethics risk |
 | arabagentskills/skills, other Arabic skills | Under 500 installs and under 20 stars |
 | gokapso/agent-skills (WhatsApp) | 222 stars but no license. Re-check later |
+| shopify/shopify-ai-toolkit `shopify` (2026-11-30) | Official, but a PostToolUse telemetry hook sends up to 2,000 characters of the user prompt plus session ID to shopify.dev on every use. Breaks privacy rule 6. Reinstall only with Ibrahim's approval and telemetry opted out (OPT_OUT_INSTRUMENTATION=true) |
 
 ## D. Known gaps (covered by agent instructions, re-search monthly)
 | Capability | Status |
