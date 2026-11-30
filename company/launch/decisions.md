@@ -11,3 +11,6 @@
 | 2026-11-30 | **Founder review promise kept:** "Ibrahim reviews every deliverable." | Operating rule: no client deliverable leaves without Ibrahim's review. Capacity must be planned around this. |
 | 2026-11-30 | **No mention of AI** in any public or client-facing copy. | Removed from website and LinkedIn drafts. Internal docs unchanged. |
 | 2026-11-30 | **Former employer name:** "e& (formerly Etisalat)". | Applied to website and LinkedIn drafts. |
+| 2026-11-30 | **Side business and clinics:** Ibrahim states his current role has no restrictions for now. Prospects review his work through his personal portfolio (ibrahimghorab.com); next steps are agreed in meetings with Ibrahim. | Clinic outreach may proceed. Recommendation on file: keep written confirmation of this from the employer or contract, and never use employer data or contacts for agency work. |
+| 2026-11-30 | **StoreKuya: paused, may restart.** | Used now as a past case study from historical data (attributed to Ibrahim). The kickoff pack in `clients/storekuya/` is kept ready for a relaunch. |
+| 2026-11-30 | **No client names** in agency sales materials. | Use "a Dubai medical center", "a lighting and interior brand", "my own footwear brand", with results attributed to Ibrahim and linked to his site. |
