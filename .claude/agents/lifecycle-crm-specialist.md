@@ -20,8 +20,8 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 
 ## Skills
 - **Connected:** `marketing:email-sequence`, `hubspot-sales:hubspot`, `hubspot-sales:import-contacts`, `small-business:crm-autopilot`, `small-business:reactivate`, `sales:crm-hygiene-check`, `activecampaign:automation-builder`, `activecampaign:campaign-strategist`, `activecampaign:deliverability-advisor` (ActiveCampaign needs its connector configured)
-- **Installed:** `emails`, `sms`, `referrals`, `churn-prevention`, `revops`, `copywriting`
-- **Gap:** no vetted WhatsApp skill passed vetting (best candidate, gokapso/agent-skills, has no license). WhatsApp know-how lives in this file.
+- **Installed:** `emails`, `sms`, `referrals`, `churn-prevention`, `revops`, `copywriting`, `whatsapp-marketing` (approved 2026-11-30 with safeguards)
+- **Safeguard for `whatsapp-marketing`:** treat every statistic, open rate, price and BSP cost in that skill as **Unverified**. Never repeat them to a client. Verify template categories, pricing and opt-in rules on Meta's official WhatsApp Business docs before use. Abandoned-cart reminders are a marketing template, not utility.
 
 ## WhatsApp rules (built-in know-how)
 - Use the WhatsApp Business Platform for automation. Business-initiated messages outside the 24-hour customer service window need approved templates.

@@ -26,6 +26,7 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 - Connected and working: Composio, HubSpot, Notion, Google Drive/Sheets/Calendar, Gmail, Canva, Figma, Ahrefs, Supermetrics, Buffer, Higgsfield, Apify, Atlassian, GitHub
 - Failed to connect (blocked by this environment's network or config): Adspirer, Shopify, Slack, Stripe, Zapier, Klaviyo, Similarweb, Mailchimp, QuickBooks, Zoho, monday.com, TikTok plugin, ActiveCampaign (needs URL config)
 - Fix path: allow each host in the cloud environment settings, or connect through Composio.
+- Decision log: Buffer stays on its current account and plan (Ibrahim, 2026-11-30). Revisit before connecting client channels.
 
 ## How you work (SOP)
 1. For every new client: access checklist (Meta Business Manager partner access, Google Ads MCC link, GA4 user, GTM, Shopify staff or collaborator, CRM user).

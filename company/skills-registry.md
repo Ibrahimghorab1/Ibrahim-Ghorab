@@ -31,6 +31,7 @@ All passed `company/hr/skill-vetting.md`. Installs = skills.sh count at sourcing
 | addyosmani/agent-skills | 121K | MIT | security-and-hardening | IT, HR |
 | shopify/shopify-ai-toolkit | 657 (official vendor) | MIT | shopify-admin (deprecated by Shopify, still usable for Admin GraphQL reference) | SEO & Web, MarTech |
 | n8n-io/skills | 633 (official vendor) | Apache-2.0 | n8n-workflow-lifecycle-official, n8n-credentials-and-security-official | MarTech, IT |
+| arnabbagxd/brand-building-skills | 935 | MIT | whatsapp-marketing (approved by Ibrahim 2026-11-30; single SKILL.md, no scripts or hooks; its figures are treated as Unverified) | Lifecycle & CRM |
 
 Security scan at install: no hidden network calls. Only `skill-creator` runs subprocesses (`claude -p`, Anthropic official).
 
@@ -50,7 +51,7 @@ Security scan at install: no hidden network calls. Only `skill-creator` runs sub
 |---|---|
 | Arabic copywriting (Egyptian, Gulf, MSA) | No trustworthy skill. Standards in `copywriter-localization.md` |
 | German marketing copy | No relevant skill found. Standards in `copywriter-localization.md` |
-| WhatsApp Business marketing | No licensed, vetted skill. Rules in `lifecycle-crm-specialist.md` |
+| WhatsApp Business marketing | Covered by `whatsapp-marketing` with safeguards in `lifecycle-crm-specialist.md` |
 | TikTok Ads | No vetted standalone skill. Covered by `ads`, `ad-creative`, Adspirer TikTok skill (when connected) |
 | Agency finance and multi-country tax | Connected finance skills + licensed accountant sign-off |
 
