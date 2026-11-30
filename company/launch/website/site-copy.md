@@ -9,7 +9,7 @@
 **Placeholders used in the copy (fill before launch):**
 - `[LINK: booking page, pending]`
 - `[WHATSAPP: number pending]`
-- `[LINK: Ibrahim's website, URL pending]`
+- Ibrahim's website: https://ibrahimghorab.com (confirmed by Ibrahim 2026-11-30)
 
 Copy diagnosis (copywriting skill): Situation A, blank brief with strong facts. The angle comes from launch-plan section 2. No proof assets exist, so the copy sells the operating model (one system, founder review, low-risk start), never results.
 
@@ -63,7 +63,7 @@ We set up the welcome messages, follow-up flows and reply templates for enquirie
 2. **Start small.** A fixed-scope Growth Audit or a 30-Day Pilot on one channel, so you can judge the work first.
 3. **Monthly retainer.** If it is a fit, we continue on a monthly plan with a set scope and regular reports.
 
-**Founder-led, AI-assisted.** We use AI tools for research, first drafts and report preparation. Ibrahim reviews every plan, ad and report before it reaches you, and he is your point of contact.
+**Founder-led.** Ibrahim reviews every plan, ad and report before it reaches you, and he is your point of contact.
 
 ### Final CTA
 
@@ -125,7 +125,7 @@ Ghorab Growth Co. شريك نمو يقوده المؤسس إبراهيم غرا�
 2. **نبدأ بخطوة صغيرة.** تدقيق نمو بنطاق محدد، أو تجربة 30 يوم على قناة وحدة، عشان تحكم على الشغل قبل أي التزام أطول.
 3. **اشتراك شهري.** إذا ناسبك الشغل، نكمل بخطة شهرية بنطاق واضح وتقارير منتظمة.
 
-**يقوده المؤسس، وبمساعدة الذكاء الاصطناعي.** نستخدم أدوات الذكاء الاصطناعي في البحث والمسودات الأولى وتجهيز التقارير، وإبراهيم يراجع كل خطة وكل إعلان وكل تقرير بنفسه، وهو اللي تتواصل معه مباشرة.
+**يقوده المؤسس بنفسه.** إبراهيم يراجع كل خطة وكل إعلان وكل تقرير بنفسه، وهو اللي تتواصل معه مباشرة.
 
 ### الدعوة الأخيرة
 
@@ -152,13 +152,13 @@ Ibrahim Ghorab has 6+ years of experience across digital marketing, paid social,
 
 **Digital marketing roles.** He has held digital marketing roles at Dot Spot Lighting LLC and Sports Excitement.
 
-**Sales and customer care.** Before marketing, Ibrahim worked in telemarketing at Etisalat UAE and in customer care at Vodafone International Services. That is why lead follow-up sits inside every plan we write, right next to the ads.
+**Sales and customer care.** Before marketing, Ibrahim worked in telemarketing at e& (formerly Etisalat) and in customer care at Vodafone International Services. That is why lead follow-up sits inside every plan we write, right next to the ads.
 
-**Clinic marketing.** Ibrahim has also worked on marketing for medical and aesthetic clinics. [LINK: Ibrahim's website, URL pending]
+**Clinic marketing.** Ibrahim has also worked on marketing for medical and aesthetic clinics in Dubai. See his full track record at [ibrahimghorab.com](https://ibrahimghorab.com).
 
 ### How Ghorab Growth Co. works
 
-We are a new agency. AI tools handle research, first drafts and report preparation. Ibrahim reviews every plan, ad, message and report before it reaches you, and you deal with him directly.
+We are a new agency. Ibrahim reviews every plan, ad, message and report before it reaches you, and you deal with him directly.
 
 Because we are new, we offer two small ways to start: a fixed-scope Growth Audit and a 30-Day Pilot on one channel. You see how we work before you commit to a monthly plan.
 

@@ -15,7 +15,7 @@
 | 6+ years in digital marketing, paid social, sales and customer care | Headlines, About, Posts 1 and 5 |
 | Founder of StoreKuya (Shopify footwear e-commerce) | Headlines, About, Posts 1, 2, 6 |
 | Digital marketing roles at Dot Spot Lighting LLC and Sports Excitement | About, Post 1 |
-| Telemarketing at Etisalat UAE; customer care at Vodafone International Services | About, Posts 1, 3, 5 |
+| Telemarketing at e& (formerly Etisalat); customer care at Vodafone International Services | About, Posts 1, 3, 5 |
 
 **Not used anywhere:** the Dot Spot Lighting "25% ROI" figure, any StoreKuya number, any client, result, testimonial or case study, any clinic-work description (decisions.md: clinic proof URL is still pending), and any wording that presents AI agents as human staff (risk R3).
 
@@ -82,9 +82,9 @@ Search results and comments truncate long headlines (Highly supported, secondary
 > - 6+ years in digital marketing, paid social, sales and customer care.
 > - Founder of StoreKuya, a Shopify footwear store. I paid for the ads and the stock with my own money, so I think about margin and cash, not only clicks.
 > - Digital marketing roles at Dot Spot Lighting LLC and Sports Excitement.
-> - Telemarketing at Etisalat UAE and customer care at Vodafone International Services. That is where I learned how much a fast, clear reply matters.
+> - Telemarketing at e& (formerly Etisalat) and customer care at Vodafone International Services. That is where I learned how much a fast, clear reply matters.
 >
-> Today I run Ghorab Growth Co. We work founder-led, with AI-assisted delivery, and I review every piece of work before it reaches a client.
+> Today I run Ghorab Growth Co. We work founder-led, and I review every piece of work before it reaches a client.
 >
 > What we do:
 > - Paid social (Meta, TikTok, Snapchat) and Google Ads
@@ -98,7 +98,7 @@ Search results and comments truncate long headlines (Highly supported, secondary
 
 Notes:
 - First two lines carry the hook because LinkedIn shows only the opening lines before "see more" (Highly supported, secondary sources).
-- "AI-assisted delivery" line depends on open item 0.2 #1.
+- Decided 2026-11-30: no mention of AI in public copy.
 - Service list mirrors CLAUDE.md section 1 and the launch focus in launch-plan section 2. SEO, DACH and CRM builds are left out on purpose (add-ons, not the lead offer).
 
 ### 1.3 Featured section plan
@@ -130,7 +130,7 @@ Alternative:
 >
 > We run paid media, tracking and WhatsApp lead handling as one system. The ad brings the click, the tracking shows which ad brought the buyer, and the follow-up turns a message into an order or a booking.
 >
-> The agency was founded by Ibrahim Ghorab, who has 6+ years in digital marketing, paid social, sales and customer care, and who founded StoreKuya, a Shopify footwear store. Delivery is AI-assisted, and Ibrahim reviews every piece of work before it reaches a client.
+> The agency was founded by Ibrahim Ghorab, who has 6+ years in digital marketing, paid social, sales and customer care, and who founded StoreKuya, a Shopify footwear store. Ibrahim reviews every piece of work before it reaches a client.
 >
 > What we do:
 > - Paid media on Meta, Google, TikTok, Snapchat and LinkedIn
@@ -187,7 +187,7 @@ How to measure every post (no targets yet, baseline needed):
 >
 > So here is what I do have.
 >
-> 6+ years in digital marketing, paid social, sales and customer care. Digital marketing roles at Dot Spot Lighting LLC and Sports Excitement. Telemarketing at Etisalat UAE and customer care at Vodafone International Services.
+> 6+ years in digital marketing, paid social, sales and customer care. Digital marketing roles at Dot Spot Lighting LLC and Sports Excitement. Telemarketing at e& (formerly Etisalat) and customer care at Vodafone International Services.
 >
 > And StoreKuya, the Shopify footwear store I founded. When the ad money and the stock money are both yours, you stop caring about clicks and start caring about what ends up in the bank.
 >
@@ -196,7 +196,7 @@ How to measure every post (no targets yet, baseline needed):
 > 2. The tracking, so you know which ad brought the buyer
 > 3. The WhatsApp reply and follow-up, where a lot of paid leads quietly die
 >
-> How we work: founder-led, with AI-assisted delivery. I review every piece of work before a client sees it.
+> How we work: founder-led. I review every piece of work before a client sees it.
 >
 > What I won't do: promise you a ROAS number before I've seen your margins and your data.
 >
@@ -246,7 +246,7 @@ Visual: none needed, or a photo from StoreKuya days if Ibrahim has one he is hap
 
 > Your ad did its job. Someone sent you a WhatsApp message. Then what?
 >
-> I've worked in telemarketing at Etisalat UAE and in customer care at Vodafone International Services. One habit from those jobs stayed with me: a person who asks today may buy from someone else tomorrow.
+> I've worked in telemarketing at e& (formerly Etisalat) and in customer care at Vodafone International Services. One habit from those jobs stayed with me: a person who asks today may buy from someone else tomorrow.
 >
 > Most ad advice stops at the click. The money is made or lost after it.
 >
@@ -324,7 +324,7 @@ Visual: Bilal turns the five checks into a 6-slide carousel (cover plus one slid
 >
 > تبي أحد يطالع معاك هالخطوات لمتجرك أو عيادتك؟ راسلني، وأرسل لك القائمة كاملة.
 
-Notes for Aisha: keep the Emirati tone ("مب", "شو", "منو", "تبي") consistent; check "شيك" reads naturally for UAE business owners or swap for "تأكد من". "اتصالات في الإمارات" refers to Etisalat UAE as fact; "فودافون" refers to Vodafone International Services (shortened for flow; restore the full name if Ibrahim prefers).
+Notes for Aisha: keep the Emirati tone ("مب", "شو", "منو", "تبي") consistent; check "شيك" reads naturally for UAE business owners or swap for "تأكد من". "اتصالات في الإمارات" refers to e& (formerly Etisalat) as fact; "فودافون" refers to Vodafone International Services (shortened for flow; restore the full name if Ibrahim prefers).
 Healthcare check: mentions "عيادتك" (your clinic) only as a business type. No treatment, outcome or body reference.
 
 ---
@@ -359,7 +359,7 @@ The line "I run client accounts the same way" describes our process going forwar
 - [ ] Every fact is in table 0.1. No numbers about StoreKuya, Dot Spot Lighting or anyone else.
 - [ ] Every [Ibrahim: confirm] marker is resolved or the line is cut.
 - [ ] No client names, logos, testimonials or results. No brand named in teardowns.
-- [ ] AI-assisted wording matches Ibrahim's decision 12.6.
+- [x] No AI mention in public copy (Ibrahim, 2026-11-30).
 - [ ] No em dash characters, no hype words.
 - [ ] Ibrahim posts it himself. No scheduling tool, no automation, no mass DMs.
 - [ ] First reply to every inbound message asks how they found us; head-of-sales logs the source.

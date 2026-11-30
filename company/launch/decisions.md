@@ -7,3 +7,7 @@
 | 2026-11-30 | **Clinic compliance gate:** before any GCC clinic outreach or ad, legal-compliance-counsel (Hafsa) confirms current MOHAP / DHA advertising rules and Meta and Google health ad policy from official sources. | Clinic deals cannot launch ads until the gate is passed. |
 | 2026-11-30 | **Buffer:** stays on its current account and plan. | Revisit before connecting client channels. |
 | 2026-11-30 | **WhatsApp skill:** installed with safeguards (its figures are Unverified). | Lifecycle & CRM (Asma). |
+| 2026-11-30 | **Ibrahim's website:** https://ibrahimghorab.com is the public reference for his track record. | Website and LinkedIn link to it. Agency copy may only repeat what the site itself states, attributed to Ibrahim personally (see `proof-inventory.md`). |
+| 2026-11-30 | **Founder review promise kept:** "Ibrahim reviews every deliverable." | Operating rule: no client deliverable leaves without Ibrahim's review. Capacity must be planned around this. |
+| 2026-11-30 | **No mention of AI** in any public or client-facing copy. | Removed from website and LinkedIn drafts. Internal docs unchanged. |
+| 2026-11-30 | **Former employer name:** "e& (formerly Etisalat)". | Applied to website and LinkedIn drafts. |
