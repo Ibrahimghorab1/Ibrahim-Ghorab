@@ -37,29 +37,29 @@ Every agent file contains its onboarding test. Status: **written, not yet run**.
 - DACH clients reach 3+ → add a dedicated German market lead
 - Real human hires → hr-director runs the human hiring track (job posts, interviews, offers)
 
-## Office names (virtual HQ, `company/office/ghorab-hq.html`)
-Staff are named in honour of the Companions of the Prophet (peace be upon him). They are fictional colleagues, not portrayals of the Companions. Ibrahim can rename anyone.
+## Office names (approved by Ibrahim 2026-11-30)
+Well-known Ancient Egyptian names. Ibrahim (CEO) keeps his own name.
 
-| Agent | Office name | Named in honour of |
-|---|---|---|
-| ops-director | Abu Bakr | Abu Bakr al-Siddiq |
-| hr-director | Umar | Umar ibn al-Khattab |
-| talent-architect | Zayd | Zayd ibn Thabit |
-| learning-development-lead | Muadh | Mu'adh ibn Jabal |
-| head-of-sales | Abdurrahman | Abd al-Rahman ibn Awf |
-| sales-development-rep | Musab | Mus'ab ibn Umayr |
-| proposal-pricing-strategist | Uthman | Uthman ibn Affan |
-| head-of-growth | Khalid | Khalid ibn al-Walid |
-| paid-media-specialist | Saad | Sa'd ibn Abi Waqqas |
-| seo-web-specialist | Salman | Salman al-Farisi |
-| lifecycle-crm-specialist | Asma | Asma bint Abi Bakr |
-| analytics-tracking-specialist | Hudhayfah | Hudhayfah ibn al-Yaman |
-| creative-director | Hassan | Hassan ibn Thabit |
-| content-video-producer | Bilal | Bilal ibn Rabah |
-| copywriter-localization | Aisha | Aisha bint Abi Bakr |
-| client-success-manager | Khadijah | Khadijah bint Khuwaylid |
-| customer-support-specialist | Rufaida | Rufaida al-Aslamiyya |
-| it-manager | Ali | Ali ibn Abi Talib |
-| martech-automation-engineer | Ammar | Ammar ibn Yasir |
-| finance-manager | Abu Ubaydah | Abu Ubaydah ibn al-Jarrah |
-| legal-compliance-counsel | Hafsa | Hafsa bint Umar |
+| Agent | Office name |
+|---|---|
+| ops-director | Khufu |
+| hr-director | Amenhotep |
+| talent-architect | Sneferu |
+| learning-development-lead | Thutmose |
+| head-of-sales | Hatshepsut |
+| sales-development-rep | Ahmose |
+| proposal-pricing-strategist | Khafre |
+| head-of-growth | Ramses |
+| paid-media-specialist | Horus |
+| seo-web-specialist | Seti |
+| lifecycle-crm-specialist | Nefertari |
+| analytics-tracking-specialist | Akhenaten |
+| creative-director | Nefertiti |
+| content-video-producer | Tutankhamun |
+| copywriter-localization | Cleopatra |
+| client-success-manager | Tiye |
+| customer-support-specialist | Isis |
+| it-manager | Imhotep |
+| martech-automation-engineer | Menkaure |
+| finance-manager | Narmer |
+| legal-compliance-counsel | Osiris |
