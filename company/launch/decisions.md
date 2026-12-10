@@ -22,3 +22,6 @@
 | 2026-12-10 | **Contact email:** contact@ibrahimghorab.com. | Used in all drafts. |
 | 2026-12-10 | **Outreach markets:** Saudi Arabia gets more weight than the UAE in the first prospect lists. | SDR list target: about 60% KSA, 40% UAE. |
 | 2026-12-10 | **LinkedIn:** Ibrahim's account is long-established and active. No "launch" or announcement posts; drafts are regular posts for the existing audience. | LinkedIn pack posts are adapted as ongoing content, not a launch. |
+| 2026-12-10 | **Remote-only delivery.** Ibrahim works alone and fully online: no on-site work, no full-time or employee-style roles. | Every prospect must suit a remote retainer or project. Disqualify anyone needing on-site presence, in-house hiring or full-time availability. |
+| 2026-12-10 | **Market order:** 1) UAE and Saudi Arabia, 2) Qatar, Bahrain, Kuwait, Oman, Jordan, 3) Europe, 4) USA. **Egypt removed** from targets. | Overrides earlier market decisions. |
+| 2026-12-10 | **Speed to start:** prioritize prospects likely to sign and start fast (already advertising, owner-led, clear gap, small decision chain). Team judgment, explained per prospect. | Add a "speed to start" score to every prospect list. |
