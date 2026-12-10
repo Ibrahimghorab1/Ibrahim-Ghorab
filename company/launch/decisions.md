@@ -14,3 +14,8 @@
 | 2026-11-30 | **Side business and clinics:** Ibrahim states his current role has no restrictions for now. Prospects review his work through his personal portfolio (ibrahimghorab.com); next steps are agreed in meetings with Ibrahim. | Clinic outreach may proceed. Recommendation on file: keep written confirmation of this from the employer or contract, and never use employer data or contacts for agency work. |
 | 2026-11-30 | **StoreKuya: paused, may restart.** | Used now as a past case study from historical data (attributed to Ibrahim). The kickoff pack in `clients/storekuya/` is kept ready for a relaunch. |
 | 2026-11-30 | **No client names** in agency sales materials. | Use "a Dubai medical center", "a lighting and interior brand", "my own footwear brand", with results attributed to Ibrahim and linked to his site. |
+| 2026-12-10 | **No prices in first outreach messages.** Prices are discussed only after a discovery call. `packages.md` stays an internal draft. | SDR and Sales use no prices in openers or sequences. |
+| 2026-12-10 | **One-person business, not registered for now.** | No company registration or business bank account for now. Proposals and invoices are issued in Ibrahim's own name. |
+| 2026-12-10 | **Website, email and WhatsApp:** use Ibrahim's personal portfolio https://www.ibrahimghorab.com and the contact email and WhatsApp listed there. No new domain or business email. | Website copy now links to the portfolio contact section. |
+| 2026-12-10 | **Connectors:** none needed for now. | Agents work from drafts, research and data Ibrahim shares. |
+| 2026-12-10 | **Contract template:** Ibrahim will check it himself. **Employer confirmation:** not needed (Ibrahim's decision). | Logged. |

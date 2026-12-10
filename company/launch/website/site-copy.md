@@ -7,8 +7,8 @@
 **KPI this copy serves:** discovery calls booked and WhatsApp clicks from the site (tracked as GA4 events per launch-plan 4.1). Secondary: zero claims that need retracting.
 
 **Placeholders used in the copy (fill before launch):**
-- `[LINK: booking page, pending]`
-- `[WHATSAPP: number pending]`
+- `https://www.ibrahimghorab.com (Contact section)`
+- `WhatsApp number as listed on https://www.ibrahimghorab.com`
 - Ibrahim's website: https://ibrahimghorab.com (confirmed by Ibrahim 2026-11-30)
 
 **v2 change (2026-11-30):** the "no proof yet" framing is replaced by Ibrahim's personal track record as stated on ibrahimghorab.com (`proof-inventory.md`). Every figure is attributed to Ibrahim, never to the agency or its clients. Every ROAS figure says platform-reported and links to his site.
@@ -27,8 +27,8 @@ Your ads, your tracking and your WhatsApp leads, run as one system.
 **Subhead:**
 Ghorab Growth Co. is a founder-led growth partner for e-commerce brands and clinics in the GCC and Egypt. Ibrahim Ghorab plans the work and reviews every deliverable himself, in Arabic and English. He is a Dubai-based performance marketer with 6+ years in marketing and AED 4M+ in ad spend managed.
 
-**Primary CTA button:** Book a discovery call → `[LINK: booking page, pending]`
-**Secondary text link:** Prefer WhatsApp? Message us → `[WHATSAPP: number pending]`
+**Primary CTA button:** Book a discovery call → `https://www.ibrahimghorab.com (Contact section)`
+**Secondary text link:** Prefer WhatsApp? Message us → `WhatsApp number as listed on https://www.ibrahimghorab.com`
 
 H1 alternatives for Hassan:
 - Option B: "From the ad to the WhatsApp reply, one team owns the whole path." Rationale: names the gap more vividly, but "one team" may read as a staffed agency; needs care given risk R3.
@@ -86,8 +86,8 @@ We set up the welcome messages, follow-up flows and reply templates for enquirie
 
 **Heading:** Running ads already, or about to start?
 **Body:** Book a discovery call with Ibrahim, or send us a message on WhatsApp.
-**Button:** Book a discovery call → `[LINK: booking page, pending]`
-**Text link:** Message us on WhatsApp → `[WHATSAPP: number pending]`
+**Button:** Book a discovery call → `https://www.ibrahimghorab.com (Contact section)`
+**Text link:** Message us on WhatsApp → `WhatsApp number as listed on https://www.ibrahimghorab.com`
 
 ---
 
@@ -104,8 +104,8 @@ Direction: `dir="rtl"` on the page.
 **النص التعريفي:**
 Ghorab Growth Co. شريك نمو يقوده المؤسس إبراهيم غراب بنفسه، للمتاجر الإلكترونية والعيادات في الخليج ومصر. إبراهيم مسوّق أداء مقيم في دبي، عنده أكثر من 6 سنوات في التسويق، وأدار إنفاق إعلاني يتجاوز 4 ملايين درهم. هو اللي يخطط الشغل ويراجع كل إعلان وكل تقرير قبل ما يوصلك، بالعربي والإنجليزي.
 
-**الزر الأساسي:** احجز مكالمة تعارف → `[LINK: booking page, pending]`
-**رابط ثانوي:** تفضّل الواتساب؟ راسلنا هنا → `[WHATSAPP: number pending]`
+**الزر الأساسي:** احجز مكالمة تعارف → `https://www.ibrahimghorab.com (Contact section)`
+**رابط ثانوي:** تفضّل الواتساب؟ راسلنا هنا → `WhatsApp number as listed on https://www.ibrahimghorab.com`
 
 بدائل العنوان للمراجعة:
 - الخيار ب: "إعلاناتك، تتبّعك، ورسايل عملائك على الواتساب، تحت إدارة وحدة." أوضح، لكنه أقل حيوية.
@@ -163,8 +163,8 @@ Ghorab Growth Co. شريك نمو يقوده المؤسس إبراهيم غرا�
 
 **العنوان:** إعلاناتك شغّالة، أو ناوي تبدأ؟
 **النص:** احجز مكالمة تعارف مع إبراهيم، أو أرسل لنا على الواتساب.
-**الزر:** احجز مكالمة تعارف → `[LINK: booking page, pending]`
-**رابط:** راسلنا على الواتساب → `[WHATSAPP: number pending]`
+**الزر:** احجز مكالمة تعارف → `https://www.ibrahimghorab.com (Contact section)`
+**رابط:** راسلنا على الواتساب → `WhatsApp number as listed on https://www.ibrahimghorab.com`
 
 ---
 
@@ -199,8 +199,8 @@ Because the agency is new, we offer two small ways to start: a fixed-scope Growt
 ### CTA
 
 **Heading:** Talk to Ibrahim directly.
-**Button:** Book a discovery call → `[LINK: booking page, pending]`
-**Text link:** Or message us on WhatsApp → `[WHATSAPP: number pending]`
+**Button:** Book a discovery call → `https://www.ibrahimghorab.com (Contact section)`
+**Text link:** Or message us on WhatsApp → `WhatsApp number as listed on https://www.ibrahimghorab.com`
 
 ---
 
@@ -212,7 +212,7 @@ Because the agency is new, we offer two small ways to start: a fixed-scope Growt
 
 **Subhead:** Our core offer is paid social, tracking and WhatsApp lead handling run together. Search, lifecycle and creative are available as separate plans. Every engagement is planned and reviewed by Ibrahim.
 
-**CTA:** Book a discovery call → `[LINK: booking page, pending]`
+**CTA:** Book a discovery call → `https://www.ibrahimghorab.com (Contact section)`
 
 ### Two ways to start
 
@@ -278,8 +278,8 @@ For brands that need a steady supply of ads and social content.
 
 **Heading:** Not sure which plan fits?
 **Body:** Tell Ibrahim what you sell, where your ads run and how you handle enquiries today. He will suggest where to start.
-**Button:** Book a discovery call → `[LINK: booking page, pending]`
-**Text link:** Message us on WhatsApp → `[WHATSAPP: number pending]`
+**Button:** Book a discovery call → `https://www.ibrahimghorab.com (Contact section)`
+**Text link:** Message us on WhatsApp → `WhatsApp number as listed on https://www.ibrahimghorab.com`
 
 ---
 
