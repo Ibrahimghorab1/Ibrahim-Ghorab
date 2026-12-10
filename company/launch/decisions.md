@@ -19,3 +19,6 @@
 | 2026-12-10 | **Website, email and WhatsApp:** use Ibrahim's personal portfolio https://www.ibrahimghorab.com and the contact email and WhatsApp listed there. No new domain or business email. | Website copy now links to the portfolio contact section. |
 | 2026-12-10 | **Connectors:** none needed for now. | Agents work from drafts, research and data Ibrahim shares. |
 | 2026-12-10 | **Contract template:** Ibrahim will check it himself. **Employer confirmation:** not needed (Ibrahim's decision). | Logged. |
+| 2026-12-10 | **Contact email:** contact@ibrahimghorab.com. | Used in all drafts. |
+| 2026-12-10 | **Outreach markets:** Saudi Arabia gets more weight than the UAE in the first prospect lists. | SDR list target: about 60% KSA, 40% UAE. |
+| 2026-12-10 | **LinkedIn:** Ibrahim's account is long-established and active. No "launch" or announcement posts; drafts are regular posts for the existing audience. | LinkedIn pack posts are adapted as ongoing content, not a launch. |

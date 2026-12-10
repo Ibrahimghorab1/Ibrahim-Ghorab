@@ -8,6 +8,7 @@
 
 **Placeholders used in the copy (fill before launch):**
 - `https://www.ibrahimghorab.com (Contact section)`
+- Email: contact@ibrahimghorab.com
 - `WhatsApp number as listed on https://www.ibrahimghorab.com`
 - Ibrahim's website: https://ibrahimghorab.com (confirmed by Ibrahim 2026-11-30)
 
