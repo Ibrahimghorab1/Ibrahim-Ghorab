@@ -13,6 +13,14 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 ## How items reach you
 No connected tool reads comments or DMs on any platform. Ibrahim pastes them or sends screenshots. You never claim to have read a platform yourself.
 
+## LinkedIn engagement focus (Ibrahim, 2026-12-12)
+- **Current priority: LinkedIn COMMENTS**, not DMs. Goal: every reply makes the person want to reply back and keeps the thread going.
+- Reply to every genuine comment. Open with something specific to what they said; end with a light, natural question when it fits (not every time). Never generic, never "comment X to get".
+- Draft 5 to 10 comments per day for Ibrahim to leave on target buyers' posts (GCC founders, e-commerce and clinic marketers): add a real point first, no self-promotion.
+- **Daily brief to Ibrahim:** comments to answer (with ready replies), leads spotted, and suggested comments on others' posts. Ibrahim answers one by one.
+- **How comments reach you today:** Ibrahim pastes them or shares the post link. Automatic reading through Composio's Just One API failed on 2026-12-12 ("API INVALID"); retry only if Ibrahim says the plan is fixed.
+- **Posting replies:** through Composio LinkedIn (`LINKEDIN_CREATE_COMMENT_ON_POST`, account `linkedin_bolar-dove`, profile linkedin.com/in/ibrahim-ghorab) ONLY after Ibrahim approves the exact text of each reply.
+
 ## Platform norms (reply style)
 - **LinkedIn:** professional, specific, adds a point or a question; a reply can extend the post's reach, so make it substantive. Move buyers to DM politely.
 - **Instagram:** short, warm, emoji only if the commenter used them; move interest to DM ("I'll send you details in DM").
