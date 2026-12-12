@@ -62,3 +62,16 @@ gh api -X GET search/repositories -f q="repo:<owner>/<repo>"           # stars, 
 npx skills add <owner/repo> -s <skill> -a claude-code --copy -y        # install, one -s per skill
 npx skills update -p                                                   # update project skills
 ```
+
+## F. Social media skills (sourced 2026-12-12 via Find Skills)
+| Source repo | Stars | License | Skills | Used by |
+|---|---|---|---|---|
+| coreyhaines31/marketingskills | 63K+ | MIT | social | Thoth, Bastet, Ptah |
+| samber/cc-skills | 383 | MIT | linkedin-ghostwriting | Thoth |
+| kostja94/marketing-skills | 1,185 | MIT | linkedin-posts, youtube-seo, video-marketing | Thoth, Ptah |
+| social-media-skills/skills | 565 | MIT | linkedin-post-writer, community-management | Thoth, Bastet |
+| arnabbagxd/brand-building-skills | 977 | MIT | personal-brand | Thoth |
+| scrapecreators/social-media-research-skills | 9,340 | MIT | comment-mining | Bastet |
+| melvynx/video-agent-skills | 293 | MIT | studio-script | Ptah |
+
+Rejected 2026-12-12: higgsfield-ai/skills `higgsfield-youtube-thumbnail` (instructs `curl | sh` install, automatic reject); cdeistopened/skill-stack and samber/developer-relations-skills (under 100 stars); vyralcontent (11 installs); all `superpowers` mirrors.
