@@ -25,3 +25,4 @@
 | 2026-12-10 | **Remote-only delivery.** Ibrahim works alone and fully online: no on-site work, no full-time or employee-style roles. | Every prospect must suit a remote retainer or project. Disqualify anyone needing on-site presence, in-house hiring or full-time availability. |
 | 2026-12-10 | **Market order:** 1) UAE and Saudi Arabia, 2) Qatar, Bahrain, Kuwait, Oman, Jordan, 3) Europe, 4) USA. **Egypt removed** from targets. | Overrides earlier market decisions. |
 | 2026-12-10 | **Speed to start:** prioritize prospects likely to sign and start fast (already advertising, owner-led, clear gap, small decision chain). Team judgment, explained per prospect. | Add a "speed to start" score to every prospect list. |
+| 2026-12-12 | **Social focus: LinkedIn only for now.** Instagram, TikTok and YouTube paused until Ibrahim reopens them. | Weekly task renamed "Weekly LinkedIn Content Batch (Thoth)" and limited to 3 LinkedIn posts (one designed carousel). |
