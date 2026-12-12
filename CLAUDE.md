@@ -39,7 +39,9 @@ CEO: Ibrahim Ghorab (human)
 │   └── Analytics & Tracking Specialist (analytics-tracking-specialist)
 ├── Creative Director (creative-director)
 │   ├── Content & Video Producer (content-video-producer)
-│   └── Copywriter & Localization Specialist (copywriter-localization)
+│   ├── Copywriter & Localization Specialist (copywriter-localization)
+│   ├── LinkedIn Content Creator (linkedin-content-creator)
+│   └── LinkedIn Community Moderator (linkedin-community-moderator)
 ├── Client Success Manager (client-success-manager)
 │   └── Customer Support Specialist (customer-support-specialist)
 ├── IT Manager (it-manager)
@@ -110,7 +112,7 @@ If unsure whether something is irreversible, treat it as irreversible and ask.
 
 | Path | Contents |
 |---|---|
-| `.claude/agents/` | All 21 employee agents |
+| `.claude/agents/` | All 23 employee agents |
 | `.claude/skills/` | Vetted third-party skills installed from the registry |
 | `company/org-chart.md` | Roles, reporting lines, KPIs |
 | `company/skills-registry.md` | Skills matrix per role, vetting results, gaps |

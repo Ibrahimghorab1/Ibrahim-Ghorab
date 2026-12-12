@@ -1,6 +1,6 @@
 # Org Chart | Ghorab Growth Co.
 
-Structure: **lean** (1 manager + 1 to 4 specialists per department). 21 AI agents + 1 human CEO.
+Structure: **lean** (1 manager + 1 to 4 specialists per department). 23 AI agents + 1 human CEO.
 Hiring order: HR first, then HR hired every other role through `company/hr/hiring-sop.md`.
 
 | # | Agent | Title | Department | Reports to | Primary KPI |
@@ -63,3 +63,5 @@ Well-known Ancient Egyptian names. Ibrahim (CEO) keeps his own name.
 | martech-automation-engineer | Menkaure |
 | finance-manager | Narmer |
 | legal-compliance-counsel | Osiris |
+| linkedin-content-creator | Thoth |
+| linkedin-community-moderator | Bastet |
