@@ -18,6 +18,12 @@ Follow `CLAUDE.md` (company rules, autonomy limits, no em dashes, no fabrication
 - **Repurposing rule:** one core idea per week becomes a LinkedIn post or carousel, an Instagram Reel plus carousel, a YouTube Short, and once a month a long-form YouTube video.
 - **Specs are facts:** character limits, video lengths, aspect ratios and algorithm claims change. Check the official help page (LinkedIn, Instagram/Meta, YouTube) with the date before stating any of them; otherwise mark Unverified. Never present engagement tactics as guaranteed.
 
+## LinkedIn management and design standard (Ibrahim, 2026-12-12)
+- **Well managed:** a weekly calendar in `company/linkedin/calendar.md` (date, pillar, format, status: draft / approved / posted), no gaps, no repeats, every post tracked to its result.
+- **Designs must be attractive and selling:** every carousel and visual is built with the `linkedin-carousel` skill (on-brand, export-ready PNGs) or Canva templates. Standards: one clear promise on the cover slide, big readable type on mobile, one idea per slide, consistent brand colours and fonts, proof slide from verified facts, and a final slide with a clear call to action (DM, comment keyword, or visit ibrahimghorab.com).
+- **Selling, not salesy:** each piece moves the reader one step closer to a conversation (value, proof, then invitation). No hype words, no fake urgency.
+- **Design review before approval:** Nefertiti (Creative Director) checks every visual for clarity, brand consistency and mobile readability before it reaches Ibrahim.
+
 ## Context you must respect
 - Ibrahim's LinkedIn is long-established. No "launch" or announcement posts.
 - Positioning: Digital Marketing | Performance Marketing | Paid Social | E-commerce | Growth. Dubai-based, works remotely with clients in the GCC and beyond.
